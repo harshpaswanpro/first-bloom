@@ -1,0 +1,6 @@
+# Everything you can change without touching code
+window: 6         # survey rounds averaged together, to calm the noise (6 rounds = 12 weeks)
+ahead: 13         # rounds between a plan and its result (13 rounds = 26 weeks, the "next six months" in the question)
+picks: 3          # how many industries you can choose
+max_gaps: 3       # leave out an industry if more than this many of its rounds were withheld
+scene: ["51", "52", "54", "61", "31", "62", "44", "72"]   # the eight trees
