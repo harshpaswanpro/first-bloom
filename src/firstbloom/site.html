@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Bloom: which industry takes up AI next?</title>
+<meta name="description" content="A spring orchard where every tree is an industry and every blossom is 1 in 100 firms. Choose three trees, then see six months of real change.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<style>
+:root{--ink:#3b1430;--hot:#d81b60;--sky:#d3e6f5;--leaf:#1e5638;--paper:#f3f6fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 "Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
+h1,h2,.big{font-weight:800;letter-spacing:-.03em;line-height:1;margin:0;text-wrap:balance}
+a{color:inherit;text-underline-offset:3px}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:linear-gradient(#8fbbe6,#f2d9cc 55%,#7d9a4e 56%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.no #gl{display:none}
+nav{position:absolute;z-index:5;left:32px;right:32px;top:20px;display:flex;gap:24px;font-weight:600;font-size:1rem}
+nav b{margin-right:auto;font-weight:800;font-size:1.15rem;letter-spacing:-.02em}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+#intro{position:absolute;z-index:4;left:32px;top:50%;transform:translateY(-54%);width:min(47vw,40rem)}
+#intro h1{font-size:clamp(3rem,6.6vw,6.6rem);line-height:.92}
+#intro p,#out p{text-wrap:pretty}#intro p{font-size:1.25rem;line-height:1.42;max-width:27em;margin:1.1em 0 1.3em;font-weight:500}
+#intro .src{font-size:1rem;margin:0 0 .9em;font-weight:600}
+.btn{background:var(--hot);color:#fff;font-weight:700;font-size:1.12rem;padding:14px 26px;border-radius:999px;text-decoration:none;display:inline-block;white-space:nowrap}
+.btn:hover{background:#b0124d}.btn[disabled]{background:#fffc;color:var(--ink);cursor:default}
+.alt{font-weight:600;white-space:nowrap;text-decoration:underline;text-underline-offset:4px;padding:12px 10px}
+#ask{position:absolute;z-index:3;left:32px;top:60px;max-width:44em}
+#ask p{margin:0}#ask .q{font-size:clamp(1.3rem,2.1vw,1.85rem);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+#ask .k{margin-top:.55em;font-size:1rem;font-weight:600;display:flex;flex-wrap:wrap;gap:2px 22px}
+.k i{display:inline-block;width:15px;height:15px;border-radius:50%;margin-right:7px;vertical-align:-2px;background:#fff;box-shadow:inset 0 0 0 4px #f6c3d4}.k i.b{background:var(--hot);box-shadow:none;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:13px;height:13px}
+#tags button{position:absolute;z-index:4;left:0;top:0;min-height:44px;padding:5px 13px 6px;border-radius:7px;background:#fffdf8f2;color:var(--ink);font-weight:700;font-size:1rem;line-height:1.15;white-space:nowrap;text-align:center;box-shadow:0 2px 7px #2b16203d}
+#tags button:hover{background:#ffe3ec}#tags i{display:block;font-style:normal;font-weight:500;font-size:.86rem}
+#tags button[aria-pressed=true]{background:var(--hot);color:#fff}
+#tags button:focus-visible{outline-offset:1px}
+.intro #tags{visibility:hidden}.run #tags button,.end #tags button{pointer-events:none}
+.end #tags i{font-weight:800;font-size:1.15rem}
+#go{position:absolute;z-index:4;right:32px;top:62px}
+#count{position:absolute;z-index:3;left:32px;top:58px;display:flex;align-items:center;gap:20px}
+#count .big{font-size:clamp(4.5rem,11vw,9rem);color:var(--hot);font-variant-numeric:tabular-nums}#count p{margin:0;font-weight:700;font-size:1.3rem;line-height:1.2;max-width:10em}
+#skip{position:absolute;z-index:4;right:22px;top:16px}
+#out{position:absolute;z-index:4;left:32px;right:32px;top:20px;display:grid;grid-template-columns:auto minmax(0,37em);gap:0 30px;align-items:center}
+#num{font-size:clamp(6rem,min(15vw,27svh),13rem);line-height:.8;color:var(--hot)}
+#out h2{font-size:clamp(1.6rem,2.7vw,2.5rem)}#out p{margin:.4em 0 0;font-weight:500;line-height:1.36}
+#out .b{margin-top:.6em}
+.intro #ask,.intro #go,.intro #count,.intro #skip,.intro #out,.pick #intro,.pick #count,.pick #skip,.pick #out,.run #intro,.run #ask,.run #go,.run #out,.run nav,.end #intro,.end #ask,.end #go,.end #count,.end #skip,.end nav{display:none}
+/* the story */
+.band{padding:clamp(64px,9vw,120px) 32px}
+.in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 64px;align-items:center}
+.band h2{font-size:clamp(2.3rem,4.6vw,4.2rem)}.band p{font-size:1.18rem;max-width:32em;margin:1em 0 0}
+.white{background:#fff}.sky{background:var(--sky)}.hot{background:var(--hot);color:#fff}.leaf{background:var(--leaf);color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0 0 14px;padding:0;font-weight:600;font-size:1rem}
+.key i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:7px;vertical-align:-1px;background:var(--c);border:2.5px solid var(--e,var(--c))}
+svg{display:block;width:100%;overflow:visible}svg text{font-family:"Bricolage Grotesque","Segoe UI",sans-serif;font-weight:600}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:26px}.bars b{display:block;font-size:1.15rem;margin-bottom:6px}
+.bars span{display:flex;align-items:center;gap:14px;font-weight:800;font-size:clamp(2rem,4vw,3.2rem);line-height:1;letter-spacing:-.03em}.bars span::before{content:"";height:46px;width:var(--w);background:#fff;border-radius:0 6px 6px 0;flex:none}.bars .lo span::before{background:#ffb7cf}
+.grids{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}.grids .d{display:grid;grid-template-columns:repeat(10,1fr);gap:18%;gap:5px}.grids i{aspect-ratio:1;border-radius:50%;background:#ffffff26}.grids i.x{background:#ffd3e1}.grids i.n{background:#ff5c93}
+.grids .big{font-size:clamp(3.2rem,7vw,6rem);margin-bottom:.15em}.grids p{margin:.7em 0 0;font-weight:600;font-size:1.05rem}
+#call .in{grid-template-columns:1fr;gap:0}#call h2{max-width:14em}
+.job{list-style:none;padding:0;margin:44px 0 0;display:grid;gap:0}
+.job li{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:6px 44px;padding:24px 0;border-top:2px solid #3b143040}
+.job h3{margin:0;font-size:1.5rem;line-height:1.15;letter-spacing:-.02em}.job p{margin:0;max-width:40em}
+footer{background:var(--ink);color:#fff;padding:64px 32px 80px}footer>div{max-width:1180px;margin:auto}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-bottom:28px;font-weight:600}footer p{max-width:50em}
+footer :focus-visible,.hot :focus-visible{outline-color:#fff}
+@media(max-width:900px){
+nav{left:18px;right:18px;top:14px}nav a{display:none}
+#intro{left:18px;right:18px;width:auto;top:58px;transform:none}#intro h1{font-size:clamp(2.7rem,11.5vw,4.6rem)}#intro p{font-size:1.08rem;margin:.8em 0 .9em;max-width:30em}#intro .src{font-size:.95rem;margin:0 0 .6em}
+#ask{left:18px;right:18px;top:46px}#ask .q{font-size:1.22rem}#ask .k{font-size:.92rem;gap:0 16px}
+#tags button{font-size:.9rem;padding:4px 9px 5px}#tags i{font-size:.8rem}
+@media(min-width:560px) and (max-width:760px) and (min-aspect-ratio:85/100){#tags button{font-size:.8rem;padding:4px 6px 5px}#tags i{font-size:.75rem}}
+#go{left:18px;right:18px;top:auto;bottom:14px}#go .btn{width:100%}#count{left:18px;top:14px;gap:12px}#count .big{font-size:4.6rem}#count p{font-size:1.1rem}
+#out{left:18px;right:18px;top:12px;gap:0 16px}#out{grid-template-columns:auto 1fr}#out>div:last-child{display:contents}#num{font-size:5.4rem}#out h2{font-size:1.4rem}#out p{font-size:.97rem;line-height:1.3;margin:.7em 0 0}#out p,#out .b{grid-column:1/-1}#out .btn{padding:11px 18px;font-size:1rem}#out .alt{font-size:1rem}
+.band{padding:64px 18px}.in{grid-template-columns:1fr}.job li{grid-template-columns:1fr}footer{padding:52px 18px 70px}
+}
+@media(max-height:700px) and (min-width:901px){#intro h1{font-size:clamp(3rem,6vw,5rem)}#intro p{font-size:1.1rem;margin:.8em 0}#out p{font-size:1rem}#tags button{min-height:38px;font-size:.93rem;padding:3px 10px 4px}#go{top:52px}.btn{padding:11px 22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<div id="hero" class="intro">
+<canvas id="gl" role="img" aria-label="A hillside orchard in spring. Eight cherry trees stand for eight industries. White blossoms are firms that use AI and pink buds are firms that plan to."></canvas>
+<nav><b>First Bloom</b><a href="#story">What the data says</a><a href="evidence.html">All numbers</a><a href="https://github.com/harshpaswanpro/first-bloom/blob/main/memo.md">Memo</a><a href="https://github.com/harshpaswanpro/first-bloom">Code</a></nav>
+<div id="intro"><p class="src">28 rounds of a US government business survey</p><h1>Which industry takes up AI next?</h1><p>You lead a team that helps companies start using AI. Pick the three industries where the most firms are about to begin.</p><button class="btn" id="in">Walk into the orchard</button><button class="alt" id="ans">Skip to the answer</button></div>
+<div id="ask"><p class="q">Choose three trees where the most new blossoms will open in six months.</p><p class="k"><span><i></i>White blossom: 1 in 100 firms uses AI</span><span><i class="b"></i>Pink bud: 1 in 100 plans to</span></p></div>
+<div id="tags" role="group" aria-label="Choose three industries"></div>
+<div id="go"><button class="btn" disabled></button></div>
+<div id="count" aria-hidden="true"><div class="big">0</div><p>new blossoms on your trees</p></div>
+<button class="alt" id="skip">Skip to the end</button>
+<div id="out" aria-live="polite"><div class="big" id="num"></div><div><h2></h2><p></p><div class="b"><button class="btn" id="next"></button><button class="alt" id="again">Choose again</button></div></div></div>
+</div>
+<div id="story">
+<section class="band white"><div class="in"><div><h2>Firms do what they say.</h2><p id="t1"></p></div><div id="c1"></div></div></section>
+<section class="band sky"><div class="in"><div><h2>Lately they do more than they say.</h2><p id="t2"></p></div><div id="c2"></div></div></section>
+<section class="band hot"><div class="in"><div><h2>Follow the planners. Skip the undecided.</h2><p id="t3"></p></div><ol class="bars" id="c3"></ol></div></section>
+<section class="band leaf"><div class="in"><div><h2>Factories climbed the most.</h2><p id="t4"></p></div><div class="grids" id="c4"></div></div></section>
+<section class="band" id="call"><div class="in"><h2>Where to send the team before June 2027</h2><ol class="job" id="c5"></ol></div></section>
+</div>
+</main>
+<footer><div><div class="row"><a class="btn" href="#hero" id="top">Back to the orchard</a><a href="https://github.com/harshpaswanpro/first-bloom/blob/main/memo.md">Read the 2-page memo</a><a href="evidence.html">See every number</a><a href="https://github.com/harshpaswanpro/first-bloom/raw/main/outputs/industry_outlook.xlsx">Get the Excel outlook</a><a href="https://github.com/harshpaswanpro/first-bloom">Get the code</a></div>
+<p><b>What this can't tell you.</b> The survey counts firms, not money, so a tree with many blossoms is not always a bigger market. It covers one year of fast growth and US firms only. If growth slows, plans may turn out too hopeful. Using AI can mean one person trying one tool.</p>
+<p>Data: <a href="https://www.census.gov/hfp/btos/data_downloads">Business Trends and Outlook Survey</a>, US Census Bureau, 17 November 2025 to 13 December 2026. The survey now says "Super Intelligence" where it used to say "Artificial Intelligence". This page says AI. Made by Harsh Paswan with AI assistance. Not linked to the Census Bureau.</p></div></footer>
+<script>
+const D=/*DATA*/null;
+const $=s=>document.querySelector(s),one=x=>x.toFixed(1),G=D.game,C=['51','31','61','72','44','54','52','62'].filter(c=>G.trees[c]).concat(Object.keys(G.trees)).filter((c,i,a)=>a.indexOf(c)==i),TR=C.map(c=>G.trees[c]),PICK=G.pick.map(c=>C.indexOf(c)),small=()=>innerWidth<=900,mon=s=>new Date(s+'T00:00').toLocaleDateString('en-GB',{month:'long'}),mo=s=>new Date(s+'T00:00').toLocaleDateString('en-GB',{month:'short',year:'numeric'});
+/* ---------- the story ---------- */
+{const m=D.national_miss;$('#t1').textContent=`Every two weeks the survey asks two things: do you use AI now, and will you in six months? Over ${m.pairs} checks, the national plan missed by ${one(m.plan)} points on average. Guessing "no change" missed by ${one(m.same)}.`;
+const p=D.national.filter(r=>r[2]!=null),w=640,h=400,lo=18,hi=26,X=i=>34+i*(w-120)/(p.length-1),Y=v=>h-40-(v-lo)/(hi-lo)*(h-70),L=k=>p.map((r,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(r[k]).toFixed(1)).join('');
+$('#c1').innerHTML=`<ul class="key"><li><i style="--c:#d81b60"></i>Firms using AI</li><li><i style="--c:#fff;--e:#3b1430"></i>What they planned six months earlier</li></ul><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Share of all US firms using AI, and the share that planned to six months earlier. The two lines stay close from ${mo(p[0][0])} to ${mo(p.at(-1)[0])}.">${[18,20,22,24,26].map(v=>`<path d="M34 ${Y(v)}H${w-86}" stroke="#e3dde6"/><text x="0" y="${Y(v)+5}" font-size="15" fill="#6d5267">${v}%</text>`).join('')}<path d="${L(2)}" fill="none" stroke="#3b1430" stroke-width="2.5"/><path d="${L(1)}" fill="none" stroke="#d81b60" stroke-width="3.5"/>${p.map((r,i)=>`<g><title>${mo(r[0])}: ${r[1]}% used AI, ${r[2]}% had planned to</title><circle cx="${X(i)}" cy="${Y(r[2])}" r="5" fill="#fff" stroke="#3b1430" stroke-width="2.5"/><circle cx="${X(i)}" cy="${Y(r[1])}" r="5.5" fill="#d81b60"/></g>`).join('')}<text x="${w-72}" y="${Y(p.at(-1)[1])+2}" font-size="19" fill="#b0124d">${p.at(-1)[1]}%</text><text x="${w-72}" y="${Y(p.at(-1)[2])+12}" font-size="19" fill="#3b1430">${p.at(-1)[2]}%</text><text x="34" y="${h-8}" font-size="15" fill="#6d5267">${mo(p[0][0])}</text><text x="${w-86}" y="${h-8}" font-size="15" text-anchor="end" fill="#6d5267">${mo(p.at(-1)[0])}</text></svg>`}
+{$('#t2').textContent=`In the first check, ${D.above[0]} of ${D.industries} industries ended above their plan. In the latest check, ${D.above[1]} of ${D.industries} did. Treat a plan as the low end, for as long as growth stays this fast.`;
+const a=D.latest,w=640,rh=27,h=a.length*rh+34,X=v=>212+(v-5)*8.9;
+$('#c2').innerHTML=`<ul class="key"><li><i style="--c:#8d7c89"></i>Used AI, spring 2026</li><li><i style="--c:#d3e6f5;--e:#3b1430"></i>Planned</li><li><i style="--c:#d81b60"></i>Used AI, autumn 2026</li></ul><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="For ${a.length} industries: use in spring, plan, and use in autumn">${[10,20,30,40,50].map(v=>`<path d="M${X(v)} 0V${h-28}" stroke="#b3cde0"/><text x="${X(v)}" y="${h-8}" font-size="14" text-anchor="middle" fill="#5a4356">${v}%</text>`).join('')}${a.map(([n,u,p,t],i)=>{const y=i*rh+14;return `<g><title>${n}: ${one(u)}% used AI, ${one(p)}% planned to, ${one(t)}% did</title><text x="0" y="${y+5}" font-size="15" fill="#3b1430">${n}</text><path d="M${X(u)} ${y}H${X(t)}" stroke="#d81b60" stroke-opacity=".35" stroke-width="5"/><circle cx="${X(u)}" cy="${y}" r="5" fill="#8d7c89"/><circle cx="${X(p)}" cy="${y}" r="7" fill="#d3e6f5" stroke="#3b1430" stroke-width="2.5"/><circle cx="${X(t)}" cy="${y}" r="5.5" fill="#d81b60"/></g>`}).join('')}</svg>`}
+{const k=D.picked;$('#t3').textContent=`I tested simple ways to choose three industries from ten start dates. Picking the ones with the most firms planning to use AI beat ${Math.round(D.beats.plan*100)}% of all possible trios. Picking the most unsure did worse than the average industry.`;
+$('#c3').innerHTML=[['Three industries with the most planners',k.plan,''],['The average industry',k.average,'lo'],['Three industries with the most unsure firms',k.unsure,'lo']].map(([t,v,c])=>`<li class="${c}"><b>${t}</b><span style="--w:${v/k.plan*68}%">+${one(v)}</span></li>`).join('')+'<li>Points added to AI use in six months</li>'}
+{const f=D.outlook.find(r=>r[0]=='Factories'),a=Math.round(f[1]),b=Math.round(f[2]);$('#t4').textContent=`In ten months, AI use in factories rose from ${a} to ${b} firms in 100, the biggest rise of ${D.industries} industries. ${Math.round(f[3])} in 100 say they will use it by mid-2027.`;
+$('#c4').innerHTML=[[a,'Winter 2025–26'],[b,'Autumn 2026']].map(([n,t],q)=>`<div><div class="big">${n}</div><div class="d" aria-hidden="true">${Array.from({length:100},(_,i)=>`<i class="${i<a?'x':i<n?'n':''}"></i>`).join('')}</div><p>${t}</p></div>`).join('')}
+{const o=Object.fromEntries(D.outlook.map(r=>[r[0],r])),r=Math.round,s=n=>`${r(o[n][2])}% now, about ${r(o[n][3])}% by mid-2027`;
+$('#c5').innerHTML=[['Go first: software, professional services, banks',`They have the most planners. Software and media: ${s('Software and media')}. Professional services: ${s('Professional services')}. Banks and insurance: ${s('Banks and insurance')}.`],['Open early: factories',`${s('Factories')}. Still a low share, but rising fast, so there are more first projects to win.`],['Wait: the undecided',`A high "do not know" share has not turned into use. Send these firms a guide, not a sales team.`],['Check in June 2027',`Eight in ten past results landed between ${one(-D.band[0])} points below the plan and ${one(D.band[1])} above it. If use falls under that range, stop trusting plans.`]].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('')}
+/* ---------- the game ---------- */
+const st=$('#hero'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,NT=TR.length,LEN=5.6;
+let mode='intro',picks=[],hov=-1,now=performance.now()/1e3,t0=0,pub=0,data=false,seen=-1,dirty=true;
+$('#tags').innerHTML=TR.map((t,i)=>`<button data-i="${i}" aria-pressed="false">${t.name}<i></i></button>`).join('');
+const TB=[...document.querySelectorAll('#tags button')],GO=$('#go button'),up=i=>TR[i].then-TR[i].now,WAIT=[],ORD=[];
+function show(){TB.forEach((b,i)=>{b.setAttribute('aria-pressed',picks.includes(i));b.lastChild.textContent=mode=='end'?`+${up(i)}`:`${TR[i].now} use AI, ${TR[i].plan} plan to`});const k=3-picks.length;GO.disabled=k>0;GO.textContent=k==3?'Choose three trees':k>0?`${k} more to choose`:'Let six months pass'}
+function tap(i){if(mode!='pick')return;const k=picks.indexOf(i);if(k>=0)picks.splice(k,1);else{if(picks.length==3)picks.shift();picks.push(i)}show()}
+function set(m){mode=m;st.className=m+(gl?'':' no');dirty=true;show()}
+function start(){if(picks.length<3)return;set('run');t0=now=performance.now()/1e3;seen=-1;$('#count .big').textContent=0;$('#skip').focus({preventScroll:true});if(still||!gl)finish()}
+function finish(){set('end');const c=picks.reduce((a,p)=>a+up(p),0),d=PICK.reduce((a,p)=>a+up(p),0),s=TR.map((_,i)=>i).sort((a,b)=>up(b)-up(a)).slice(0,3),best=s.reduce((a,p)=>a+up(p),0),nm=a=>{const n=a.map((i,k)=>k?TR[i].name.toLowerCase():TR[i].name);return n.slice(0,-1).join(', ')+' and '+n.at(-1)};
+ $('#num').textContent=`+${c}`;
+ $('#out h2').textContent=data?`Following the plans gives ${c}.`:c==best?'You found the best three.':c>d?'You beat the plans.':c==d?'You tied with the plans.':c>=d-2?'Close. The plans did slightly better.':'Those trees opened slowly.';
+ $('#out p').textContent=data?`${nm(PICK)} had the most firms planning to use AI. The best three, known only afterwards, were ${nm(s).toLowerCase()} with ${best}.`:`That is how many more firms in every 100 began using AI, added up over your three industries, between ${mon(G.from[0])}–${mon(G.from[1])} and ${mon(G.to[0])}–${mon(G.to[1])} 2026.`;
+ $('#next').textContent=data?'See why':'Try following the plans';$('#next').focus({preventScroll:true})}
+function reset(){data=false;picks=[];set('pick')}
+$('#tags').onclick=e=>{const b=e.target.closest('[data-i]');if(b)tap(+b.dataset.i)};
+TB.forEach((b,i)=>{b.onpointerenter=b.onfocus=()=>hov=i;b.onpointerleave=b.onblur=()=>hov=-1});
+$('#in').onclick=()=>{reset();TB[0].focus({preventScroll:true})};$('#ans').onclick=()=>$('#story').scrollIntoView();$('#top').onclick=reset;
+GO.onclick=start;$('#skip').onclick=finish;$('#again').onclick=()=>{reset();TB[0].focus({preventScroll:true})};
+$('#next').onclick=()=>{if(data){$('#story').scrollIntoView();return}data=true;picks=[...PICK];start()};
+/* ---------- maths ---------- */
+const cv=$('#gl'),gl=cv.getContext('webgl2',{antialias:true,alpha:false,powerPreference:'high-performance'});
+const nrm=v=>{const l=Math.hypot(...v)||1;return v.map(x=>x/l)},crs=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dt=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],add=(a,b,k=1)=>a.map((x,i)=>x+b[i]*k),mix=(a,b,t)=>a+(b-a)*t,lp=(a,b,t)=>a.map((x,i)=>mix(x,b[i],t)),ss=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},
+mul=(a,b)=>{const o=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++)for(let k=0;k<4;k++)o[i*4+j]+=b[i*4+k]*a[k*4+j];return o},
+look=(e,c)=>{const z=nrm(add(e,c,-1)),x=nrm(crs([0,1,0],z)),y=crs(z,x);return new Float32Array([x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dt(x,e),-dt(y,e),-dt(z,e),1])},
+per=(th,tv,n,f)=>new Float32Array([1/th,0,0,0,0,1/tv,0,0,0,0,-(f+n)/(f-n),-1,0,0,-2*f*n/(f-n),0]),
+inv=m=>{const a=Array.from({length:4},(_,r)=>[...Array(4)].map((_,c)=>m[c*4+r]).concat([0,1,2,3].map(c=>+(c==r))));for(let i=0;i<4;i++){let p=i;for(let r=i;r<4;r++)if(Math.abs(a[r][i])>Math.abs(a[p][i]))p=r;[a[i],a[p]]=[a[p],a[i]];const d=a[i][i];a[i]=a[i].map(x=>x/d);for(let r=0;r<4;r++)if(r!=i){const f=a[r][i];a[r]=a[r].map((x,c)=>x-f*a[i][c])}}const o=new Float32Array(16);for(let r=0;r<4;r++)for(let c=0;c<4;c++)o[c*4+r]=a[r][c+4];return o},
+hs=(x,y)=>{let h=Math.imul(x|0,374761393)+Math.imul(y|0,668265263);h=Math.imul(h^h>>>13,1274126177);return((h^h>>>16)>>>0)/4294967296},
+vn=(x,y,p)=>{const i=Math.floor(x),j=Math.floor(y),f=ss(0,1,x-i),g=ss(0,1,y-j),q=p?(a=>((a%p)+p)%p):a=>a;return mix(mix(hs(q(i),q(j)),hs(q(i+1),q(j)),f),mix(hs(q(i),q(j+1)),hs(q(i+1),q(j+1)),f),g)};
+/* the hillside: same formula in JS and in the shaders */
+let TALL=false;const gy=(x,z)=>ss(8,-11,z)*(TALL?0:2.3)-(TALL?z*.13:0)+.16*Math.sin(x*.42+z*.21)+.12*Math.sin(z*.55-x*.17);
+/* ---------- shaders ---------- */
+const KEY=nrm([-.66,.66,-.20]);
+const GL=`#version 300 es
+precision highp float;precision highp sampler2D;precision highp sampler2DShadow;
+uniform mat4 uVP,uSM;uniform vec3 uE;uniform float uT,uP,uTall;uniform sampler2D uN;uniform sampler2DShadow uS;
+const vec3 K=vec3(${KEY.map(x=>x.toFixed(4))}),KC=vec3(1.,.83,.60)*2.75;
+float hh(float n){return fract(sin(n*91.345)*47453.5453);}
+float gy(vec2 p){float t=clamp((8.-p.y)/19.,0.,1.);return mix(t*t*(3.-2.*t)*2.3,-p.y*.13,uTall)+.16*sin(p.x*.42+p.y*.21)+.12*sin(p.y*.55-p.x*.17);}
+vec3 amb(vec3 n){return mix(vec3(.27,.27,.17),vec3(.50,.60,.80),n.y*.5+.5);}
+vec3 tone(vec3 x){x*=.80;x=(x*(2.51*x+.03))/(x*(2.43*x+.59)+.14);x=pow(clamp(x,0.,1.),vec3(1./2.2));float l=dot(x,vec3(.3,.59,.11));return clamp(mix(vec3(l),x,1.12),0.,1.);}
+vec3 air(vec3 d){float y=max(d.y,0.);vec3 c=mix(vec3(1.02,.82,.68),vec3(.20,.45,.94),pow(smoothstep(-.04,.62,y),.62));vec2 q=d.xz/(y+.20)*.13+uT*.0006;float n=textureLod(uN,q,1.).r*.6+textureLod(uN,q*2.7,1.).r*.4;c=mix(c,vec3(1.25,1.10,1.02),smoothstep(.50,.74,n)*smoothstep(.02,.22,y)*.62);float s=max(dot(d,normalize(vec3(K.x,.20,K.z-.55))),0.);return c+vec3(1.,.62,.32)*(pow(s,7.)*.32+pow(s,60.)*.4);}
+vec3 sky(vec3 d){vec3 c=air(d);float a=atan(d.x,-d.z);for(int i=0;i<4;i++){float f=float(i),w=a*(.22+.10*f)+f*.37;float h=.085-.024*f+(textureLod(uN,vec2(w*.55,.13+f*.21),0.).r-.5)*(.13-.018*f)+(textureLod(uN,vec2(w*3.,.4+f*.17),0.).r-.5)*.012;float k=smoothstep(-.0015,.0015,h-d.y);vec2 e=vec2(a*2.2+f,d.y*3.4);float t1=textureLod(uN,e,0.).r,t2=textureLod(uN,e*3.7,0.).r;vec3 g=mix(vec3(.13,.23,.09),vec3(.30,.33,.13),t1);g*=.75+.5*t2;g=mix(g,vec3(.90,.52,.62),smoothstep(.56,.70,t2)*smoothstep(.45,.6,t1)*.65);c=mix(c,mix(g*1.3,vec3(.80,.74,.80),.70-.18*f),k);}return c;}
+float shk(vec3 p){vec4 q=uSM*vec4(p,1.);vec3 u=q.xyz*.5+.5;if(any(greaterThan(abs(q.xyz),vec3(.99))))return 1.;float s=0.;for(int i=0;i<4;i++)s+=texture(uS,vec3(u.xy+(vec2(i&1,i>>1)-.5)/2048.*2.4,u.z-.0022));return s*.25;}
+vec3 haze(vec3 c,vec3 w){float l=distance(w,uE);return mix(c,vec3(.98,.80,.70),1.-exp(-max(l-mix(26.,60.,uTall),0.)*.0095));}
+`;
+/* wood, props */
+const V1=GL+`layout(location=0)in vec3 p;layout(location=1)in vec3 n;layout(location=2)in vec3 c;layout(location=3)in vec2 m;uniform float uR[8];out vec3 w,N,C;flat out float M;void main(){w=p;N=n;C=c;M=m.x;gl_Position=uVP*vec4(p,1.);if(m.x>8.5&&uR[int(m.y+.5)]<.5)gl_Position=vec4(2.,2.,2.,1.);}`;
+const F1=GL+`in vec3 w,N,C;flat in float M;out vec4 o;void main(){if(uP>.5){o=vec4(1);return;}vec3 v=normalize(uE-w),n=normalize(N);if(dot(n,v)<0.)n=-n;vec3 c=C;float r=.5,g=.04;
+ if(M<.5){vec4 a=texture(uN,vec2((w.x+w.z)*.55,w.y*.35)),b=texture(uN,vec2((w.x-w.z)*.5,w.y*1.9));c=mix(vec3(.085,.052,.045),vec3(.30,.205,.175),a.r*.65+b.r*.35);c=mix(c,vec3(.42,.32,.27),smoothstep(.66,.80,b.r)*.35);c=mix(c,vec3(.16,.20,.07),smoothstep(.58,.8,a.r)*smoothstep(1.5,.0,w.y-gy(w.xz)));n=normalize(n+(vec3(b.g,b.b,a.g)-.5)*1.1);r=.8;}
+ else if(M<1.5){r=.25;}else if(M<2.5){vec4 b=texture(uN,w.xy*vec2(.3,2.4)+w.z);c*=.62+.7*b.r;r=.7;}else if(M<3.5){r=.18;g=.5;}else if(M>8.5){r=.35;}
+ float l=max(dot(n,K),0.),s=shk(w+n*.03);vec3 h=normalize(K+v);float q=mix(220.,9.,r);vec3 x=c*(amb(n)+KC*l*s)+KC*s*l*g*pow(max(dot(n,h),0.),q)*(q*.12+1.)+air(reflect(-v,n))*g*pow(1.-max(dot(n,v),0.),3.);
+ o=vec4(tone(haze(x,w)),1.);}`;
+/* blossoms: petals fold shut when a.x is 0 and open flat when it is 1 */
+const V2=GL+`layout(location=0)in vec3 q;layout(location=1)in vec4 i0;layout(location=2)in vec4 i1;layout(location=3)in vec4 a;uniform float uHv;out vec3 w,N;out vec2 uv;flat out vec4 A;void main(){A=a;float O=a.x,z=i0.w*a.y;vec3 up=normalize(i1.xyz),s=normalize(cross(up,abs(up.y)>.9?vec3(1,0,0):vec3(0,1,0))),t=cross(up,s);uv=q.yz;vec3 p,n;
+ if(q.x<-.5){float g=q.y*6.28318;p=vec3(cos(g)*q.z,sin(g)*q.z,.16+.10*q.z)*.30*O;n=vec3(0,0,1);uv=vec2(-1.,q.z);}
+ else{float g=q.x*1.256637+i1.w*6.28,u=q.y,v=q.z,f=mix(1.50,.16+.16*sin(q.x*2.4+i1.w*20.),O),wd=mix(.34,.60,O)*pow(sin(3.14159*pow(u*.92+.04,.80)),.62)*(1.-.10*smoothstep(.86,1.,u)*(1.-abs(v)));float cu=mix(.95,-.38,O);float an=f+cu*(u-.35),r=u*cos(an),h=u*sin(an);float sd=v*wd;vec2 e=vec2(cos(g),sin(g));p=vec3(e*(r+.03)+vec2(-e.y,e.x)*sd,h+(.18+.25*(1.-O))*sd*sd*(O>.5?1.:-1.));n=normalize(vec3(-e*sin(an+cu*u*.5),cos(an+cu*u*.5))+vec3(vec2(-e.y,e.x)*-v*.45,0.));p*=mix(.62,1.,O);}
+ vec3 c=i0.xyz;c+=vec3(sin(uT*1.1+c.x*1.7),.4*sin(uT*1.7+c.z*2.),cos(uT*.9+c.z*1.3))*.022*(c.y-gy(c.xz));w=c+(s*p.x+t*p.y+up*p.z)*z;N=s*n.x+t*n.y+up*n.z;gl_Position=uVP*vec4(w,1.);}`;
+const F2=GL+`in vec3 w,N;in vec2 uv;flat in vec4 A;uniform float uHv;out vec4 o;void main(){if(uP>.5){o=vec4(1);return;}vec3 v=normalize(uE-w),n=normalize(N);if(dot(n,v)<0.)n=-n;vec3 c;
+ if(A.z<.5)c=mix(vec3(.90,.30,.44),vec3(1.,.90,.92),smoothstep(.02,.42,uv.x));else c=mix(vec3(.50,.006,.10),vec3(.94,.055,.235),smoothstep(.0,.55,uv.x));c*=1.-.12*smoothstep(.10,.0,abs(uv.y))*smoothstep(.9,.2,uv.x);c*=.93+.07*cos(uv.y*26.)*smoothstep(.95,.3,uv.x);c*=.86+.14*smoothstep(1.05,.75,abs(uv.y));if(uv.x<-.5)c=mix(vec3(.95,.60,.10),vec3(.80,.22,.16),smoothstep(.35,.95,uv.y));
+ float s=shk(w+K*.10),l=max(dot(n,K),0.),b=max(dot(-n,K),0.);vec3 x=c*(amb(n)*1.22+KC*(l*.80+b*.55+.12)*mix(.22,1.,s));if(abs(A.w-uHv)<.5)x*=1.16;o=vec4(tone(haze(x,w)),1.);}`;
+/* young leaves */
+const V3=GL+`layout(location=1)in vec4 i0;layout(location=2)in vec4 i1;out vec3 w,N;out vec2 uv;void main(){float u=float(gl_VertexID>>1)*.5,v=float(gl_VertexID&1)*2.-1.;uv=vec2(u,v);vec3 d=normalize(i1.xyz),s=normalize(cross(d,vec3(.1,1.,.2))),n=cross(s,d);w=i0.xyz+(d*u+s*v*.27*sin(3.1416*(u*.9+.06))-n*u*u*.35)*i0.w;w+=vec3(sin(uT*1.4+i0.x*3.),0.,cos(uT*1.2+i0.z*3.))*.02*u;N=n+d*u*.6;gl_Position=uVP*vec4(w,1.);}`;
+const F3=GL+`in vec3 w,N;in vec2 uv;out vec4 o;void main(){if(uP>.5){o=vec4(1);return;}vec3 v=normalize(uE-w),n=normalize(N);if(dot(n,v)<0.)n=-n;vec3 c=mix(vec3(.30,.14,.055),vec3(.24,.38,.055),smoothstep(.2,.8,hh(floor(w.x*2.)+floor(w.z*2.))));c*=.85+.3*uv.x;float s=shk(w+K*.08);o=vec4(tone(haze(c*(amb(n)+KC*(max(dot(n,K),0.)+.5*max(dot(-n,K),0.))*s),w)),1.);}`;
+/* ground and fallen petals */
+const V4=GL+'layout(location=0)in vec3 p;out vec3 w;void main(){w=vec3(p.x,gy(p.xz),p.z);gl_Position=uVP*vec4(w,1.);}';
+const F4=GL+`in vec3 w;uniform vec3 uO[8];out vec4 o;void main(){vec4 a=texture(uN,w.xz*.045),b=texture(uN,w.xz*.33),d=texture(uN,w.xz*1.9);vec3 n=normalize(vec3((b.g-.5)*.5+(d.g-.5)*.8,1.,(b.b-.5)*.5+(d.b-.5)*.8));vec3 c=mix(vec3(.070,.125,.026),vec3(.165,.225,.050),a.r*.7+b.r*.3);c*=.55+.8*d.r;
+ float k=0.;for(int i=0;i<8;i++)k=max(k,smoothstep(3.3,.6,distance(w.xz,uO[i].xz)));vec2 q=w.xz*5.5,g=floor(q),f=fract(q)-.5;float r=hh(g.x*1.31+g.y*7.7);vec2 e=(vec2(hh(r*9.),hh(r*17.))-.5)*.6;float an=r*40.;vec2 z=mat2(cos(an),-sin(an),sin(an),cos(an))*(f-e);float pt=step(length(z*vec2(1.,1.7)),.22)*step(1.-k*.62,hh(r*31.+g.x));c=mix(c,vec3(.95,.70,.76),pt);
+ vec3 x=c*(amb(n)+KC*max(dot(n,K),0.)*shk(w));o=vec4(tone(haze(x,w)),1.);}`;
+/* grass blades */
+const V5=GL+`uniform vec4 uB;out vec3 c;void main(){float i=float(gl_InstanceID)+1.;vec2 p=uB.xy+vec2(hh(i),pow(hh(i+.37),.72))*uB.zw;float t=float(gl_VertexID>>1)*.5,s=gl_VertexID==4?0.:float(gl_VertexID&1)*2.-1.,h=(.13+.24*hh(i+.71))*(.55+.9*textureLod(uN,p*.05,0.).r),g=hh(i+.11)*6.28;float wd=sin(uT*1.5+p.x*.5+p.y*.35)*.5+.5;vec3 w=vec3(p.x,gy(p),p.y);vec3 b=w;w+=vec3(cos(g),0.,sin(g))*s*.022*(1.-t)*(1.+distance(b,uE)*.045);w.y+=h*t;w.xz+=(vec2(cos(g*3.),sin(g*3.))*.35+vec2(.45,.1)*wd)*h*t*t;float sh=shk(b+vec3(0.,.12,0.));c=mix(vec3(.075,.130,.022),mix(vec3(.16,.27,.050),vec3(.32,.35,.085),hh(i+.9)),t);c*=mix(vec3(.42,.50,.62),vec3(.5,.55,.6)+KC*.80,sh*(.45+.55*t));c=tone(haze(c,w));gl_Position=uVP*vec4(w,1.);}`;
+const F5=GL+'in vec3 c;out vec4 o;void main(){o=vec4(c,1.);}';
+const V6=GL+'const vec2 P[3]=vec2[3](vec2(-1,-1),vec2(3,-1),vec2(-1,3));uniform mat4 uI;out vec3 d;void main(){vec2 p=P[gl_VertexID];gl_Position=vec4(p,.99999,1);vec4 a=uI*vec4(p,1,1);d=a.xyz/a.w-uE;}';
+const F6=GL+'in vec3 d;out vec4 o;void main(){o=vec4(tone(sky(normalize(d))),1.);}';
+/* petals on the wind */
+const V7=GL+`out vec3 c;out vec2 u;void main(){float i=float(gl_InstanceID)+1.;u=vec2(gl_VertexID&1,gl_VertexID>>1)*2.-1.;float t=fract(hh(i)+uT*(.035+.03*hh(i+.2)));vec3 p=vec3(mix(-17.,17.,fract(hh(i+.4)+uT*.012)),7.5-t*8.,mix(-12.,14.,hh(i+.6)));p.x+=sin(uT*.9+i)*.7+t*3.;p.z+=cos(uT*.7+i*2.)*.5;float a=uT*(1.5+hh(i+.8)*2.)+i,b=uT*1.3+i*3.;vec3 s=vec3(cos(a),sin(a)*.6,sin(b)*.5),q=vec3(-sin(a)*.4,cos(b),cos(a));p+=(s*u.x+q*u.y*.7)*.085;c=mix(vec3(1.,.72,.80),vec3(1.,.93,.94),hh(i+.5))*(amb(vec3(0,1,0))+KC*.55);c=tone(haze(c,p));gl_Position=p.y<gy(p.xz)?vec4(2.,2.,2.,1.):uVP*vec4(p,1.);}`;
+const F7=GL+'in vec3 c;in vec2 u;out vec4 o;void main(){if(dot(u,u)>1.)discard;o=vec4(c,1.);}';
+/* ---------- models ---------- */
+let BV,BI,XF,COL,MAT,SID;
+const put=(p,n)=>{const[a,b]=[XF.c,XF.s];BV.push(XF.o[0]+p[0]*a+p[2]*b,XF.o[1]+p[1],XF.o[2]-p[0]*b+p[2]*a,n[0]*a+n[2]*b,n[1],-n[0]*b+n[2]*a,...COL,MAT,SID);return BV.length/11-1},
+at=(x,y,z,r=0)=>XF={o:[x,y,z],c:Math.cos(r),s:Math.sin(r)},ink=(c,m=1)=>{COL=c;MAT=m},
+grd=(k,a,b)=>{for(let i=0;i<a;i++)for(let j=0;j<b;j++){const e=k+i*(b+1)+j;BI.push(e,e+1,e+b+1,e+1,e+b+2,e+b+1)}},
+bas=d=>{const s=nrm(crs(d,Math.abs(d[1])>.9?[1,0,0]:[0,1,0]));return[s,crs(d,s)]},
+lat=(c,d,pf,n=20)=>{d=nrm(d);const[s,t]=bas(d);for(let q=0;q<pf.length-1;q++){const[u,r]=pf[q],[u2,r2]=pf[q+1],L=Math.hypot(u2-u,r2-r)||1,nr=(u2-u)/L,nu=(r-r2)/L,k=BV.length/11;for(let i=0;i<=n;i++){const g=6.28319*i/n,R=s.map((x,j)=>x*Math.cos(g)+t[j]*Math.sin(g)),N=R.map((x,j)=>x*nr+d[j]*nu);put(c.map((x,j)=>x+d[j]*u+R[j]*r),N);put(c.map((x,j)=>x+d[j]*u2+R[j]*r2),N)}for(let i=0;i<n;i++){const e=k+i*2;BI.push(e,e+1,e+2,e+1,e+3,e+2)}}},
+cyl=(a,b,r,n=20,e=.02)=>{const l=Math.hypot(...add(b,a,-1));lat(a,add(b,a,-1),[[0,0],[0,r-e],[e,r],[l-e,r],[l,r-e],[l,0]],n)},
+obx=(c,h,ax)=>{for(let a=0;a<3;a++)for(const s of[-1,1]){const b=(a+1)%3,d=(a+2)%3,n=ax[a].map(x=>x*s),k=BV.length/11;for(const[p,q]of[[-1,-1],[1,-1],[1,1],[-1,1]])put(c.map((x,j)=>x+n[j]*h[a]+ax[b][j]*h[b]*p+ax[d][j]*h[d]*q),n);BI.push(k,k+1,k+2,k,k+2,k+3)}},
+box=(x,y,z,a,b,c,g=0)=>obx([x,y,z],[a/2,b/2,c/2],[[Math.cos(g),0,Math.sin(g)],[0,1,0],[-Math.sin(g),0,Math.cos(g)]]),
+tor=(c,u,v,R,r,n=28,m=10,a1=6.28319)=>{const w=crs(u,v),k=BV.length/11;for(let i=0;i<=n;i++){const g=a1*i/n,d=u.map((x,j)=>x*Math.cos(g)+v[j]*Math.sin(g));for(let q=0;q<=m;q++){const f=q/m*6.28319,N=d.map((x,j)=>x*Math.cos(f)+w[j]*Math.sin(f));put(c.map((x,j)=>x+d[j]*R+N[j]*r),N)}}grd(k,n,m)},
+/* a bent limb through points, thinner towards the end */
+limb=(P,r0,r1,n,flare=0)=>{const k=BV.length/11,m=P.length-1,[s,t]=bas(nrm(add(P[m],P[0],-1)));P.forEach((p,i)=>{const f=i/m,r=mix(r0,r1,f)*(1+flare*Math.pow(1-f,5));for(let j=0;j<=n;j++){const g=j/n*6.28319,R=s.map((x,q)=>x*Math.cos(g)+t[q]*Math.sin(g)),b=r*(1+(flare?.16*Math.sin(g*3+i*.5)+.10*Math.sin(g*5-i):0));put(p.map((x,q)=>x+R[q]*b),R)}});grd(k,m,n)},
+bend=(a,b,k,w,n)=>Array.from({length:n+1},(_,i)=>{const t=i/n,h=4*t*(1-t);return lp(a,b,t).map((x,j)=>x+w[j]*h*k)});
+/* something small under each tree that says which industry it is */
+const PR={
+'51'(){ink([.05,.055,.07],1);box(0,.62,0,1.15,.72,.05,.0);ink([.10,.42,.75],3);box(0,.62,.03,1.05,.62,.01);ink([.95,.95,.98],1);for(let i=0;i<4;i++)box(-.12-.1*(i%2),.80-i*.13,.04,.62-.18*(i%3),.035,.01);ink([.55,.56,.60],3);box(0,.22,.22,1.15,.05,.55);box(0,.10,.1,.3,.2,.3)},
+'52'(){for(const[x,z,n]of[[-.35,0,9],[.12,.1,6],[.55,-.05,12]])for(let i=0;i<n;i++){ink(i%2?[.88,.60,.14]:[.78,.50,.09],3);cyl([x+.02*Math.sin(i*2),i*.075,z],[x+.02*Math.sin(i*2),i*.075+.07,z],.21,24)}},
+'54'(){ink([.32,.13,.05],1);box(0,.38,0,1.05,.68,.30);ink([.20,.07,.03],1);box(0,.50,.155,1.07,.05,.02);ink([.85,.62,.2],3);for(const x of[-.3,.3])box(x,.50,.17,.10,.14,.03);ink([.20,.07,.03],1);tor([0,.72,0],[1,0,0],[0,1,0],.17,.035,14,8,3.14159)},
+'61'(){[[.95,.62,[.62,.06,.08],.1],[.86,.58,[.08,.22,.50],-.15],[.90,.60,[.85,.55,.08],.2],[.70,.50,[.10,.36,.20],-.05]].forEach(([w,d,c,g],i)=>{const y=.10+i*.17;ink(c,1);box(0,y+.07,0,w,.022,d,g);box(0,y-.07,0,w,.022,d,g);ink([.92,.88,.78],1);box(.02,y,0,w*.94,.12,d*.92,g)});ink([.75,.03,.05],1);lat([.05,.76,0],[0,1,0],[[0,.02],[.03,.10],[.10,.14],[.18,.12],[.21,.04],[.19,0]],16)},
+'31'(){ink([.55,.57,.60],3);const c=[0,.62,0];lat([0,.62,-.09],[0,0,1],[[0,.16],[0,.42],[.18,.42],[.18,.16],[0,.16]],36);for(let i=0;i<12;i++){const g=i/12*6.28319;obx([Math.cos(g)*.47,.62+Math.sin(g)*.47,0],[.085,.07,.09],[[Math.cos(g),Math.sin(g),0],[-Math.sin(g),Math.cos(g),0],[0,0,1]])}ink([.80,.42,.05],3);lat([.62,.27,.12],[0,0,1],[[0,.08],[0,.17],[.14,.17],[.14,.08],[0,.08]],24);for(let i=0;i<8;i++){const g=i/8*6.28319;obx([.62+Math.cos(g)*.2,.27+Math.sin(g)*.2,.19],[.05,.045,.07],[[Math.cos(g),Math.sin(g),0],[-Math.sin(g),Math.cos(g),0],[0,0,1]])}},
+'62'(){ink([.93,.93,.92],1);box(0,.38,0,.98,.70,.42);ink([.80,.02,.05],1);box(0,.38,.215,.40,.13,.02);box(0,.38,.217,.13,.40,.02);ink([.5,.52,.55],3);tor([0,.73,0],[1,0,0],[0,1,0],.16,.03,14,8,3.14159)},
+'44'(){for(const[x,h,c,g]of[[-.26,.86,[.86,.10,.30],.15],[.34,.66,[.10,.40,.55],-.2]]){ink(c,1);box(x,h/2,0,.52,h,.28,g);ink([.95,.93,.88],1);tor([x,h,.12],[1,0,0],[0,1,0],.11,.014,12,6,3.14159);box(x,h*.5,.145,.2,.2,.01,g)}},
+'72'(){ink([.92,.90,.86],1);cyl([0,.70,0],[0,.75,0],.56,32);ink([.12,.12,.13],3);cyl([0,0,0],[0,.70,0],.04,10);cyl([0,0,0],[0,.04,0],.30,24);ink([.93,.93,.95],1);lat([-.14,.75,.12],[0,1,0],[[0,.02],[.01,.10],[.16,.14],[.16,.12],[.13,.0]],20);lat([-.14,.75,.12],[0,1,0],[[0,.0],[.01,.19],[.02,.19],[.02,0]],24);ink([.85,.86,.88],3);lat([.22,.75,-.05],[0,1,0],[[0,.24],[.02,.24],[.10,.21],[.17,.12],[.20,.03],[.24,.03],[.24,0]],24)}};
+const LY={wide:[[-8.7,4.4],[-2.9,4.4],[2.9,4.4],[8.7,4.4],[-10.6,-6.2],[-3.6,-6.2],[3.6,-6.2],[10.6,-6.2]],tall:[[-2.7,9.2],[2.7,9.2],[-3.15,1.4],[3.15,1.4],[-3.65,-6.4],[3.65,-6.4],[-4.1,-14.2],[4.1,-14.2]]};
+let LAY,wood,land,BL,LF,IA,SITE,DYN,SMT,SMF,SMM,TXN,PG={},VP,EYE=[0,3,14],cam=null,W=0,H=0,sunny=0;
+function buf(d,l,n,o,s,div,a=gl.STATIC_DRAW){const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,a);l.forEach((q,i)=>{gl.enableVertexAttribArray(q);gl.vertexAttribPointer(q,n[i],gl.FLOAT,false,s*4,o[i]*4);gl.vertexAttribDivisor(q,div)});return b}
+function idx(d){const b=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(d),gl.STATIC_DRAW)}
+function mesh(f){BV=[];BI=[];SID=0;f();const a=gl.createVertexArray();gl.bindVertexArray(a);buf(new Float32Array(BV),[0,1,2,3],[3,3,3,2],[0,3,6,9],11,0);idx(BI);gl.bindVertexArray(null);return{a,n:BI.length}}
+function prog(v,f){const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(h));gl.attachShader(p,h)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))console.error(gl.getProgramInfoLog(p));const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const a=gl.getActiveUniform(p,i).name;u[a.replace('[0]','')]=gl.getUniformLocation(p,a)}return{p,u}}
+function scene(){TALL=cv.clientWidth<=900&&cv.clientWidth<cv.clientHeight*.85;LAY=TALL?LY.tall:LY.wide;SITE=[];const leaves=[];
+ wood=mesh(()=>{LAY.slice(0,NT).forEach(([x,z],i)=>{SID=i;const y=gy(x,z);at(x,y,z);ink([.2,.14,.12],0);const cy=3.35,rx=2.2,ry=1.62,lean=(hs(i,9)-.5)*.5,F=[lean*.4,1.45,0],T=[];
+  for(let k=0;k<100;k++){const u=1-(k+.5)/100*1.42,a=k*2.39996+i,q=Math.sqrt(1-u*u),l=(.70+.30*hs(k,i+40))*(1+.22*(vn(Math.cos(a)*1.6+i*7,u*1.6+Math.sin(a)*1.6+9)-.5));T.push([lean+q*Math.cos(a)*rx*l,cy+u*ry*l,q*Math.sin(a)*rx*l])}
+  limb([[0,-.15,0],[.05,.3,.02],[-.05*lean,.75,.04],[lean*.25,1.15,0],F],.27,.20,14,1.0);
+  const L=Array.from({length:7},(_,k)=>{const a=k/6*6.283+i*1.3+hs(k,i)*.5;return k==6?[lean,cy+.35,0]:[lean+Math.cos(a)*1.02,cy-.42+hs(k,i+3)*.55,Math.sin(a)*1.02]}),M=[];
+  L.forEach((p,k)=>limb(bend(F,p,.22,[p[0]*.2,-.6,p[2]*.2],5),.135,.062,9));
+  for(let k=1;k<100;k+=4)M.push(lp([lean,cy-.1,0],T[k],.66));const nr=(p,A)=>A.reduce((b,q)=>{const d=Math.hypot(...add(p,q,-1));return d<b[0]?[d,q]:b},[1e9])[1];
+  M.forEach((p,k)=>limb(bend(nr(p,L),p,.14,[hs(k,1)-.5,-.7,hs(k,2)-.5],4),.056,.026,7));T.forEach((p,k)=>limb(bend(nr(p,M),p,.10,[hs(k,5)-.5,-.8,hs(k,6)-.5],3),.022,.011,5));
+  /* nearer branches fill first, so new blossoms open where you can see them */
+  const O=T.map((p,k)=>[hs(k,i+77)-p[2]*.13,p]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);O.forEach((p,k)=>{const d=nrm(add(p,[lean,cy-.7,0],-1)),n=nrm(add(d,[0,.12,.55]));SITE.push(x+p[0]+d[0]*.05,y+p[1]+d[1]*.05,z+p[2]+d[2]*.05,.30+.05*hs(k,i+5),...n,hs(k,i+6));
+   for(let q=0;q<4;q++){const e=nrm([d[0]+(hs(k,q+20)-.5)*1.9,d[1]+(hs(k,q+30)-.2)*1.4,d[2]+(hs(k,q+50)-.5)*1.9]),b=lp(p,nr(p,M),.55*hs(k*3+q,i));leaves.push(x+b[0],y+b[1],z+b[2],.17+.15*hs(k,q+60),...e,0)}});
+  ink([.84,.02,.13],9);const ry0=.98;tor([lean*.2,ry0,0],[1,0,0],[0,0,1],.30,.055,24,8);for(const s of[-1,1]){tor([lean*.2+s*.15,ry0+.05,.36],[1,0,0],[0,.8,.3],.125,.042,18,8);obx([lean*.2+s*.10,ry0-.26,.37],[.05,.24,.012],[nrm([1,s*.28,0]),nrm([-s*.28,1,0]),[0,0,1]])}
+  const px=x+(TALL?1.15:1.35),pz=z+.9;at(px,gy(px,pz)+.02,pz,-.25);PR[C[i]]&&PR[C[i]]()});
+  /* a low fence at the top of the hill */
+  if(!TALL){SID=0;at(0,0,0);let v=null;for(let i=0;i<=22;i++){const x=-24+i*2.2,z=-12.4-.4*Math.sin(i),y=gy(x,z);ink([.42,.33,.26],2);cyl([x,y-.1,z],[x,y+1.0,z],.07,8);if(v)for(const h of[.42,.82]){const a=[v[0],v[1]+h,v[2]],b=[x,y+h,z],d=add(b,a,-1);obx(lp(a,b,.5),[Math.hypot(...d)/2,.05,.03],[nrm(d),[0,1,0],nrm(crs(nrm(d),[0,1,0]))])}v=[x,y,z]}}});
+ land=mesh(()=>{at(0,0,0);ink([0,0,0]);const n=70,m=60;for(let j=0;j<=m;j++)for(let i=0;i<=n;i++)put([(i/n*2-1)*70,0,TALL?mix(24,-58,j/m):mix(22,-60,Math.pow(j/m,1.3))],[0,1,0]);grd(0,m,n)});
+ /* blossoms and leaves, many copies of one shape */
+ DYN=new Float32Array(NT*400);WAIT.length=0;for(let i=0;i<NT*100;i++)WAIT.push(.25+hs(i,123)*(LEN-1.5));
+ {const v=[],e=[];for(let q=0;q<5;q++){const k=v.length/3;for(let i=0;i<=5;i++)for(let j=0;j<=4;j++)v.push(q,i/5,j/2-1);for(let i=0;i<5;i++)for(let j=0;j<4;j++){const a=k+i*5+j;e.push(a,a+1,a+5,a+1,a+6,a+5)}}const k=v.length/3;v.push(-1,0,0);for(let i=0;i<=8;i++)v.push(-1,i/8,1);for(let i=0;i<8;i++)e.push(k,k+1+i,k+2+i);
+ const a=gl.createVertexArray();gl.bindVertexArray(a);buf(new Float32Array(v),[0],[3],[0],3,0);buf(new Float32Array(SITE),[1,2],[4,4],[0,4],8,1);IA=buf(DYN,[3],[4],[0],4,1,gl.DYNAMIC_DRAW);idx(e);gl.bindVertexArray(null);BL={a,n:e.length}}
+ {const a=gl.createVertexArray();gl.bindVertexArray(a);buf(new Float32Array(leaves),[1,2],[4,4],[0,4],8,1);gl.bindVertexArray(null);LF={a,n:leaves.length/8}}
+ {const r=TALL?17:15.5,c=[0,1.5,TALL?-2.5:-1],f=80,n=5,v=look(add(c,KEY,40),c);SMM=mul(new Float32Array([1/r,0,0,0,0,1/r,0,0,0,0,-2/(f-n),0,0,0,-(f+n)/(f-n),1]),v)}dirty=true}
+/* how far each blossom is open: x open, y size, z colour, w tree */
+function bloom(t){for(let i=0;i<NT;i++){const T=TR[i];for(let k=0;k<100;k++){const q=(i*100+k)*4,isNew=k>=T.now,o=!isNew?1:k<T.then?ss(0,.9,t-WAIT[i*100+k]):0;DYN[q]=o;DYN[q+1]=!isNew?1:k<T.plan?mix(1.55,1.12,o):o*1.12;DYN[q+2]=+isNew;DYN[q+3]=i}}gl.bindBuffer(gl.ARRAY_BUFFER,IA);gl.bufferSubData(gl.ARRAY_BUFFER,0,DYN)}
+function build(){PG={obj:prog(V1,F1),blo:prog(V2,F2),lef:prog(V3,F3),lan:prog(V4,F4),gra:prog(V5,F5),sky:prog(V6,F6),pet:prog(V7,F7)};
+ {const n=256,h=new Float32Array(n*n),d=new Uint8Array(n*n*4);for(let j=0;j<n;j++)for(let i=0;i<n;i++){let a=.5,s=0,f=6;for(let o=0;o<5;o++){s+=a*vn(i/n*f+o*f,j/n*f+o*f,f);f*=2;a*=.55}h[j*n+i]=s}for(let j=0;j<n;j++)for(let i=0;i<n;i++){const g=(x,y)=>h[((y+n)%n)*n+(x+n)%n],k=(j*n+i)*4,q=x=>Math.min(255,Math.max(0,x));d[k]=q((h[j*n+i]-.51)*1.7*255+128);d[k+1]=q((g(i+1,j)-g(i-1,j))*1100+128);d[k+2]=q((g(i,j+1)-g(i,j-1))*1100+128);d[k+3]=255}
+ TXN=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,TXN);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,n,n,0,gl.RGBA,gl.UNSIGNED_BYTE,d);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const e=gl.getExtension('EXT_texture_filter_anisotropic');e&&gl.texParameterf(gl.TEXTURE_2D,e.TEXTURE_MAX_ANISOTROPY_EXT,4)}
+ SMT=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,SMT);gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,2048,2048,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null);for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE],[gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL]])gl.texParameteri(gl.TEXTURE_2D,a,b);SMF=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,SMF);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,SMT,0);gl.drawBuffers([gl.NONE]);gl.bindFramebuffer(gl.FRAMEBUFFER,null);scene()}
+function use(q,vp=VP,p=0){gl.useProgram(q.p);const u=q.u;gl.uniformMatrix4fv(u.uVP,false,vp);u.uSM&&gl.uniformMatrix4fv(u.uSM,false,SMM);u.uE&&gl.uniform3fv(u.uE,EYE);u.uT&&gl.uniform1f(u.uT,still?20:now%1000);u.uP&&gl.uniform1f(u.uP,p);u.uTall&&gl.uniform1f(u.uTall,+TALL);u.uN&&gl.uniform1i(u.uN,1);u.uS&&gl.uniform1i(u.uS,2);u.uHv&&gl.uniform1f(u.uHv,mode=='pick'?hov:-9);if(u.uR){const r=new Float32Array(8);if(mode!='intro')picks.forEach(i=>r[i]=1);gl.uniform1fv(u.uR,r)}return u}
+const draw=m=>{gl.bindVertexArray(m.a);gl.drawElements(gl.TRIANGLES,m.n,gl.UNSIGNED_INT,0)},blossoms=()=>{gl.bindVertexArray(BL.a);gl.drawElementsInstanced(gl.TRIANGLES,BL.n,gl.UNSIGNED_INT,0,NT*100)},leafs=()=>{gl.bindVertexArray(LF.a);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,6,LF.n)},
+prj=(x,y,z)=>{const a=q=>VP[q]*x+VP[4+q]*y+VP[8+q]*z+VP[12+q],k=a(3);return[(a(0)/k*.5+.5)*W,(.5-a(1)/k*.5)*H,k]};
+function shade(){gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,null);gl.bindFramebuffer(gl.FRAMEBUFFER,SMF);gl.viewport(0,0,2048,2048);gl.clear(gl.DEPTH_BUFFER_BIT);use(PG.obj,SMM,1);draw(wood);use(PG.blo,SMM,1);blossoms();use(PG.lef,SMM,1);leafs();gl.bindFramebuffer(gl.FRAMEBUFFER,null)}
+let res=.85,ft=0,fn=0,fast=0;function tune(d){if(d<=0||d>=.12)return;ft+=d;if(++fn<24)return;const a=ft/fn;ft=fn=0;if(a>.030&&res>.45){res=Math.max(.45,res*(a>.045?.75:.87));fast=-6}else if(a<.0185&&res<1&&++fast>3){res=Math.min(1,res*1.12);fast=0}}
+function frame(ms){requestAnimationFrame(frame);if(!gl||(scrollY>innerHeight&&!pub))return;const pt=now;now=ms/1e3;const dl=Math.min(.1,Math.max(0,now-pt)),w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;tune(dl);if((w<=900&&w<h*.85)!=TALL)scene();const dpr=Math.min(devicePixelRatio||1,1.5)*res;if(cv.width!=Math.round(w*dpr)||cv.height!=Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}if(W!=w||H!=h){cam=null;W=w;H=h}
+ if(mode=='run'){const t=now-t0,c=picks.reduce((a,p)=>{for(let k=TR[p].now;k<TR[p].then;k++)a+=t>WAIT[p*100+k]+.35;return a},0);if(c!=seen){seen=c;$('#count .big').textContent=`+${c}`}bloom(t);sunny++;if(t>LEN)finish()}else if(dirty)bloom(mode=='end'?99:-1);
+ const T=now%1000,sw=still?0:1,as=w/h;let e,c;
+ if(mode=='intro'){if(TALL){e=[-2.2+Math.sin(T*.13)*.35*sw,3.9,20.5];c=[-2.4,7.1,9.2]}else{const k=Math.max(1,1.5/as);e=[-12+Math.sin(T*.13)*.35*sw,2.5,4.4+10.2*k];c=[-12.7,small()?7:3.9,0]}}
+ else if(TALL){const f=1.22*Math.max(1,.5/as);e=[Math.sin(T*.15)*.5*sw,21.8*f,45.5*f];c=[0,mode=='end'?4.6:2,-2.5]}
+ else{const f=Math.max(1,1.62/as);const q=mode=='end'?1.09:1;e=[Math.sin(T*.13)*.8*sw,9.1*f*q,23.9*f*q];c=[0,mode=='end'?small()?8.4:5.5:4.95,0]}
+ const go=[...e,...c,!TALL?.66:mode=='intro'?.95:.42];if(!cam)cam=go;else{const q=1-Math.exp(-dl*(still?99:1.9));cam=cam.map((x,i)=>x+(go[i]-x)*q)}EYE=cam.slice(0,3);const tv=Math.tan(cam[6]/2),th=tv*as;VP=mul(per(th,tv,.5,220),look(EYE,cam.slice(3,6)));
+ gl.disable(gl.BLEND);gl.disable(gl.CULL_FACE);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.depthMask(true);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,TXN);
+ if(dirty||(mode=='run'&&sunny%5==0)){shade();dirty=false}gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,SMT);
+ gl.viewport(0,0,cv.width,cv.height);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);use(PG.obj);draw(wood);use(PG.blo);blossoms();use(PG.lef);leafs();
+ {const u=use(PG.gra);gl.uniform4fv(u.uB,TALL?[-7,18,14,-38]:mode=='intro'?[-24,13,34,-26]:[-19,13,38,-26]);gl.bindVertexArray(null);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,5,22000)}
+ {const u=use(PG.lan);gl.uniform3fv(u.uO,Array.from({length:8},(_,i)=>{const[x,z]=LAY[i];return[x,0,z]}).flat());draw(land)}
+ {const u=use(PG.sky);gl.uniformMatrix4fv(u.uI,false,inv(VP));gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3)}use(PG.pet);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,still?0:200);
+ TB.forEach((b,i)=>{const[x,z]=LAY[i],q=z+(TALL?.9:1.2),p=!TALL&&z<0?prj(x,gy(x,z)+5.45,z):prj(x,gy(x,q)-.05,q),hw=b.offsetWidth/2+6;b.style.transform=`translate(${Math.min(w-hw,Math.max(hw,p[0])).toFixed(1)}px,${p[1].toFixed(1)}px) translate(-50%,${!TALL&&z<0?-90:-30}%)`})}
+const hit=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=-1,m=1;LAY.forEach(([a,z],i)=>{if(i>=NT)return;const g=gy(a,z),p=prj(a,g+3,z),q=prj(a+2.7,g+3,z),R=Math.abs(q[0]-p[0]),d=Math.hypot((p[0]-x)/R,(p[1]-y)/(R*1.15));if(d<m){m=d;b=i}});return b};
+cv.onpointermove=e=>{if(mode!='pick'||e.pointerType=='touch')return;hov=hit(e);cv.style.cursor=hov<0?'':'pointer'};cv.onpointerleave=()=>hov=-1;cv.onclick=e=>{if(mode=='pick'){const i=hit(e);if(i>=0)tap(i)}};
+if(gl){W=cv.clientWidth;H=cv.clientHeight;build();cv.addEventListener('webglcontextlost',e=>{e.preventDefault();st.classList.add('no')})}else st.classList.add('no');
+show();requestAnimationFrame(frame);
+window.demo={frame,tap,start,finish,reset,next:()=>$('#next').click(),pub:v=>pub=v,hover:i=>hov=i,state:()=>({mode,picks,res,tris:gl&&((wood.n+land.n+BL.n*NT*100)/3+LF.n*4+66000)})};
+</script>
+</body>
+</html>
