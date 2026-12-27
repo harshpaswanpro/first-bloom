@@ -1,0 +1,2762 @@
+{
+ "rounds": 28,
+ "first_day": "2025-11-17",
+ "last_day": "2026-12-13",
+ "answers": 9547,
+ "withheld": 3213,
+ "industries": 17,
+ "fine_industries": 45,
+ "national": [
+  {
+   "round": "202524",
+   "start": "2025-11-17",
+   "end": "2025-11-30",
+   "use": 17.3,
+   "plan": 21.1,
+   "planned_for_now": null
+  },
+  {
+   "round": "202525",
+   "start": "2025-12-01",
+   "end": "2025-12-14",
+   "use": 17.2,
+   "plan": 20.9,
+   "planned_for_now": null
+  },
+  {
+   "round": "202526",
+   "start": "2025-12-15",
+   "end": "2025-12-28",
+   "use": 17.8,
+   "plan": 21.3,
+   "planned_for_now": null
+  },
+  {
+   "round": "202601",
+   "start": "2025-12-29",
+   "end": "2026-01-11",
+   "use": 17.7,
+   "plan": 22.4,
+   "planned_for_now": null
+  },
+  {
+   "round": "202602",
+   "start": "2026-01-12",
+   "end": "2026-01-25",
+   "use": 18.2,
+   "plan": 22.1,
+   "planned_for_now": null
+  },
+  {
+   "round": "202603",
+   "start": "2026-01-26",
+   "end": "2026-02-08",
+   "use": 18.9,
+   "plan": 22.1,
+   "planned_for_now": null
+  },
+  {
+   "round": "202604",
+   "start": "2026-02-09",
+   "end": "2026-02-22",
+   "use": 17.5,
+   "plan": 21.0,
+   "planned_for_now": null
+  },
+  {
+   "round": "202605",
+   "start": "2026-02-23",
+   "end": "2026-03-08",
+   "use": 18.2,
+   "plan": 21.8,
+   "planned_for_now": null
+  },
+  {
+   "round": "202606",
+   "start": "2026-03-09",
+   "end": "2026-03-22",
+   "use": 18.9,
+   "plan": 22.3,
+   "planned_for_now": null
+  },
+  {
+   "round": "202607",
+   "start": "2026-03-23",
+   "end": "2026-04-05",
+   "use": 19.1,
+   "plan": 22.5,
+   "planned_for_now": null
+  },
+  {
+   "round": "202608",
+   "start": "2026-04-06",
+   "end": "2026-04-19",
+   "use": 19.8,
+   "plan": 23.0,
+   "planned_for_now": null
+  },
+  {
+   "round": "202609",
+   "start": "2026-04-20",
+   "end": "2026-05-03",
+   "use": 19.8,
+   "plan": 22.8,
+   "planned_for_now": null
+  },
+  {
+   "round": "202610",
+   "start": "2026-05-04",
+   "end": "2026-05-17",
+   "use": 19.5,
+   "plan": 22.7,
+   "planned_for_now": null
+  },
+  {
+   "round": "202611",
+   "start": "2026-05-18",
+   "end": "2026-05-31",
+   "use": 20.6,
+   "plan": 23.7,
+   "planned_for_now": 21.1
+  },
+  {
+   "round": "202612",
+   "start": "2026-06-01",
+   "end": "2026-06-14",
+   "use": 20.6,
+   "plan": 23.9,
+   "planned_for_now": 20.9
+  },
+  {
+   "round": "202613",
+   "start": "2026-06-15",
+   "end": "2026-06-28",
+   "use": 20.6,
+   "plan": 23.7,
+   "planned_for_now": 21.3
+  },
+  {
+   "round": "202614",
+   "start": "2026-06-29",
+   "end": "2026-07-12",
+   "use": 21.7,
+   "plan": 24.5,
+   "planned_for_now": 22.4
+  },
+  {
+   "round": "202615",
+   "start": "2026-07-13",
+   "end": "2026-07-26",
+   "use": 21.5,
+   "plan": 24.3,
+   "planned_for_now": 22.1
+  },
+  {
+   "round": "202616",
+   "start": "2026-07-27",
+   "end": "2026-08-09",
+   "use": 21.8,
+   "plan": 25.9,
+   "planned_for_now": 22.1
+  },
+  {
+   "round": "202617",
+   "start": "2026-08-10",
+   "end": "2026-08-23",
+   "use": 22.4,
+   "plan": 25.9,
+   "planned_for_now": 21.0
+  },
+  {
+   "round": "202618",
+   "start": "2026-08-24",
+   "end": "2026-09-06",
+   "use": 23.2,
+   "plan": 27.3,
+   "planned_for_now": 21.8
+  },
+  {
+   "round": "202619",
+   "start": "2026-09-07",
+   "end": "2026-09-20",
+   "use": 23.8,
+   "plan": 27.6,
+   "planned_for_now": 22.3
+  },
+  {
+   "round": "202620",
+   "start": "2026-09-21",
+   "end": "2026-10-04",
+   "use": 23.8,
+   "plan": 27.7,
+   "planned_for_now": 22.5
+  },
+  {
+   "round": "202621",
+   "start": "2026-10-05",
+   "end": "2026-10-18",
+   "use": 24.6,
+   "plan": 28.6,
+   "planned_for_now": 23.0
+  },
+  {
+   "round": "202622",
+   "start": "2026-10-19",
+   "end": "2026-11-01",
+   "use": 24.2,
+   "plan": 27.6,
+   "planned_for_now": 22.8
+  },
+  {
+   "round": "202623",
+   "start": "2026-11-02",
+   "end": "2026-11-15",
+   "use": 25.0,
+   "plan": 28.2,
+   "planned_for_now": 22.7
+  },
+  {
+   "round": "202624",
+   "start": "2026-11-16",
+   "end": "2026-11-29",
+   "use": 24.6,
+   "plan": 28.3,
+   "planned_for_now": 23.7
+  },
+  {
+   "round": "202625",
+   "start": "2026-11-30",
+   "end": "2026-12-13",
+   "use": 24.7,
+   "plan": 29.0,
+   "planned_for_now": 23.9
+  }
+ ],
+ "national_miss": {
+  "plan": 1.05,
+  "same": 4.13,
+  "pairs": 15
+ },
+ "tests": [
+  {
+   "start": 0,
+   "average": 3.26,
+   "best": 5.39,
+   "picked": {
+    "plan": 4.17,
+    "use": 4.17,
+    "gap": 5.28,
+    "unsure": 2.56
+   },
+   "beats": {
+    "plan": 0.85,
+    "use": 0.85,
+    "gap": 1.0,
+    "unsure": 0.23
+   },
+   "miss": {
+    "plan": 1.32,
+    "same": 3.26,
+    "tide": 1.29
+   },
+   "above_plan": 7,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.52,
+     "plan": 10.98,
+     "unsure": 23.85,
+     "gap": 2.46,
+     "tide": 12.32,
+     "then": 8.54,
+     "rise": 0.02
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 13.4,
+     "plan": 14.08,
+     "unsure": 18.93,
+     "gap": 0.68,
+     "tide": 17.2,
+     "then": 17.38,
+     "rise": 3.98
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 9.17,
+     "plan": 12.87,
+     "unsure": 19.28,
+     "gap": 3.7,
+     "tide": 12.97,
+     "then": 13.15,
+     "rise": 3.98
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 12.43,
+     "plan": 17.42,
+     "unsure": 22.27,
+     "gap": 4.98,
+     "tide": 16.23,
+     "then": 18.67,
+     "rise": 6.23
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 13.57,
+     "plan": 20.02,
+     "unsure": 24.07,
+     "gap": 6.45,
+     "tide": 17.37,
+     "then": 18.38,
+     "rise": 4.82
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 12.63,
+     "plan": 16.57,
+     "unsure": 23.07,
+     "gap": 3.93,
+     "tide": 16.43,
+     "then": 15.95,
+     "rise": 3.32
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 7.58,
+     "plan": 10.7,
+     "unsure": 22.18,
+     "gap": 3.12,
+     "tide": 11.38,
+     "then": 10.15,
+     "rise": 2.57
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 37.67,
+     "plan": 43.05,
+     "unsure": 21.62,
+     "gap": 5.38,
+     "tide": 41.47,
+     "then": 42.47,
+     "rise": 4.8
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 30.42,
+     "plan": 34.08,
+     "unsure": 24.23,
+     "gap": 3.67,
+     "tide": 34.22,
+     "then": 35.53,
+     "rise": 5.12
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 23.53,
+     "plan": 26.63,
+     "unsure": 24.33,
+     "gap": 3.1,
+     "tide": 27.33,
+     "then": 27.03,
+     "rise": 3.5
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 34.17,
+     "plan": 37.48,
+     "unsure": 21.55,
+     "gap": 3.32,
+     "tide": 37.97,
+     "then": 38.23,
+     "rise": 4.07
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 16.58,
+     "plan": 19.9,
+     "unsure": 20.23,
+     "gap": 3.32,
+     "tide": 20.38,
+     "then": 19.95,
+     "rise": 3.37
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 30.62,
+     "plan": 35.23,
+     "unsure": 22.13,
+     "gap": 4.62,
+     "tide": 34.42,
+     "then": 34.27,
+     "rise": 3.65
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 20.7,
+     "plan": 24.93,
+     "unsure": 24.57,
+     "gap": 4.23,
+     "tide": 24.5,
+     "then": 23.3,
+     "rise": 2.6
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 17.53,
+     "plan": 21.75,
+     "unsure": 25.92,
+     "gap": 4.22,
+     "tide": 21.33,
+     "then": 19.12,
+     "rise": 1.58
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 8.0,
+     "plan": 11.48,
+     "unsure": 22.43,
+     "gap": 3.48,
+     "tide": 11.8,
+     "then": 8.85,
+     "rise": 0.85
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 9.85,
+     "plan": 12.12,
+     "unsure": 19.13,
+     "gap": 2.27,
+     "tide": 13.65,
+     "then": 10.82,
+     "rise": 0.97
+    }
+   ],
+   "from": [
+    "2025-11-17",
+    "2026-02-08"
+   ],
+   "to": [
+    "2026-05-18",
+    "2026-08-09"
+   ]
+  },
+  {
+   "start": 1,
+   "average": 3.57,
+   "best": 6.17,
+   "picked": {
+    "plan": 5.59,
+    "use": 5.59,
+    "gap": 5.82,
+    "unsure": 2.38
+   },
+   "beats": {
+    "plan": 0.99,
+    "use": 0.99,
+    "gap": 0.99,
+    "unsure": 0.12
+   },
+   "miss": {
+    "plan": 1.27,
+    "same": 3.59,
+    "tide": 1.51
+   },
+   "above_plan": 8,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.5,
+     "plan": 10.98,
+     "unsure": 23.12,
+     "gap": 2.48,
+     "tide": 12.25,
+     "then": 8.4,
+     "rise": -0.1
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 12.78,
+     "plan": 14.85,
+     "unsure": 19.58,
+     "gap": 2.07,
+     "tide": 16.53,
+     "then": 17.62,
+     "rise": 4.84
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 9.5,
+     "plan": 12.77,
+     "unsure": 19.67,
+     "gap": 3.27,
+     "tide": 13.25,
+     "then": 13.53,
+     "rise": 4.03
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 12.63,
+     "plan": 17.38,
+     "unsure": 22.32,
+     "gap": 4.75,
+     "tide": 16.38,
+     "then": 19.37,
+     "rise": 6.73
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 13.82,
+     "plan": 19.75,
+     "unsure": 24.57,
+     "gap": 5.93,
+     "tide": 17.57,
+     "then": 18.5,
+     "rise": 4.68
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 12.62,
+     "plan": 16.57,
+     "unsure": 23.27,
+     "gap": 3.95,
+     "tide": 16.37,
+     "then": 15.83,
+     "rise": 3.22
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 7.23,
+     "plan": 10.48,
+     "unsure": 23.25,
+     "gap": 3.25,
+     "tide": 10.98,
+     "then": 10.08,
+     "rise": 2.85
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 37.63,
+     "plan": 43.37,
+     "unsure": 22.58,
+     "gap": 5.73,
+     "tide": 41.38,
+     "then": 43.67,
+     "rise": 6.03
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 30.5,
+     "plan": 35.0,
+     "unsure": 24.85,
+     "gap": 4.5,
+     "tide": 34.25,
+     "then": 36.25,
+     "rise": 5.75
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 23.88,
+     "plan": 27.1,
+     "unsure": 25.37,
+     "gap": 3.22,
+     "tide": 27.63,
+     "then": 27.2,
+     "rise": 3.32
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 34.12,
+     "plan": 37.53,
+     "unsure": 22.42,
+     "gap": 3.42,
+     "tide": 37.87,
+     "then": 39.1,
+     "rise": 4.98
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 16.57,
+     "plan": 20.05,
+     "unsure": 21.4,
+     "gap": 3.48,
+     "tide": 20.32,
+     "then": 20.22,
+     "rise": 3.65
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 30.28,
+     "plan": 34.93,
+     "unsure": 23.4,
+     "gap": 4.65,
+     "tide": 34.03,
+     "then": 34.55,
+     "rise": 4.27
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 20.78,
+     "plan": 24.87,
+     "unsure": 25.6,
+     "gap": 4.08,
+     "tide": 24.53,
+     "then": 23.35,
+     "rise": 2.57
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 17.38,
+     "plan": 21.48,
+     "unsure": 26.33,
+     "gap": 4.1,
+     "tide": 21.13,
+     "then": 18.63,
+     "rise": 1.25
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 7.67,
+     "plan": 10.85,
+     "unsure": 23.35,
+     "gap": 3.18,
+     "tide": 11.42,
+     "then": 8.8,
+     "rise": 1.13
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 9.8,
+     "plan": 12.33,
+     "unsure": 19.43,
+     "gap": 2.53,
+     "tide": 13.55,
+     "then": 11.35,
+     "rise": 1.55
+    }
+   ],
+   "from": [
+    "2025-12-01",
+    "2026-02-22"
+   ],
+   "to": [
+    "2026-06-01",
+    "2026-08-23"
+   ]
+  },
+  {
+   "start": 2,
+   "average": 3.68,
+   "best": 6.61,
+   "picked": {
+    "plan": 6.04,
+    "use": 5.19,
+    "gap": 5.77,
+    "unsure": 2.52
+   },
+   "beats": {
+    "plan": 0.99,
+    "use": 0.91,
+    "gap": 0.97,
+    "unsure": 0.15
+   },
+   "miss": {
+    "plan": 1.36,
+    "same": 3.76,
+    "tide": 1.64
+   },
+   "above_plan": 7,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.54,
+     "plan": 10.88,
+     "unsure": 22.37,
+     "gap": 2.34,
+     "tide": 12.27,
+     "then": 7.88,
+     "rise": -0.66
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 10.92,
+     "plan": 13.7,
+     "unsure": 21.95,
+     "gap": 2.78,
+     "tide": 14.65,
+     "then": 16.13,
+     "rise": 5.21
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 9.7,
+     "plan": 12.82,
+     "unsure": 20.33,
+     "gap": 3.12,
+     "tide": 13.43,
+     "then": 14.1,
+     "rise": 4.4
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 13.13,
+     "plan": 17.2,
+     "unsure": 22.58,
+     "gap": 4.07,
+     "tide": 16.87,
+     "then": 20.37,
+     "rise": 7.23
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 14.23,
+     "plan": 19.83,
+     "unsure": 24.87,
+     "gap": 5.6,
+     "tide": 17.97,
+     "then": 18.95,
+     "rise": 4.72
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 12.28,
+     "plan": 16.2,
+     "unsure": 24.05,
+     "gap": 3.92,
+     "tide": 16.02,
+     "then": 15.9,
+     "rise": 3.62
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 7.62,
+     "plan": 10.47,
+     "unsure": 24.27,
+     "gap": 2.85,
+     "tide": 11.35,
+     "then": 9.85,
+     "rise": 2.23
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 37.33,
+     "plan": 42.93,
+     "unsure": 23.55,
+     "gap": 5.6,
+     "tide": 41.07,
+     "then": 43.93,
+     "rise": 6.6
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 30.53,
+     "plan": 35.42,
+     "unsure": 25.75,
+     "gap": 4.88,
+     "tide": 34.27,
+     "then": 36.52,
+     "rise": 5.98
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 24.2,
+     "plan": 27.7,
+     "unsure": 26.15,
+     "gap": 3.5,
+     "tide": 27.93,
+     "then": 27.92,
+     "rise": 3.72
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 34.52,
+     "plan": 38.07,
+     "unsure": 22.95,
+     "gap": 3.55,
+     "tide": 38.25,
+     "then": 40.05,
+     "rise": 5.53
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 17.15,
+     "plan": 20.55,
+     "unsure": 21.72,
+     "gap": 3.4,
+     "tide": 20.88,
+     "then": 20.53,
+     "rise": 3.38
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 31.12,
+     "plan": 35.18,
+     "unsure": 24.7,
+     "gap": 4.07,
+     "tide": 34.85,
+     "then": 34.57,
+     "rise": 3.45
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 20.85,
+     "plan": 25.27,
+     "unsure": 26.25,
+     "gap": 4.42,
+     "tide": 24.58,
+     "then": 23.67,
+     "rise": 2.82
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 17.55,
+     "plan": 20.97,
+     "unsure": 27.32,
+     "gap": 3.42,
+     "tide": 21.28,
+     "then": 18.57,
+     "rise": 1.02
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 7.58,
+     "plan": 10.8,
+     "unsure": 23.93,
+     "gap": 3.22,
+     "tide": 11.32,
+     "then": 8.9,
+     "rise": 1.32
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 9.75,
+     "plan": 12.35,
+     "unsure": 20.12,
+     "gap": 2.6,
+     "tide": 13.48,
+     "then": 11.82,
+     "rise": 2.07
+    }
+   ],
+   "from": [
+    "2025-12-15",
+    "2026-03-08"
+   ],
+   "to": [
+    "2026-06-15",
+    "2026-09-06"
+   ]
+  },
+  {
+   "start": 3,
+   "average": 3.94,
+   "best": 7.12,
+   "picked": {
+    "plan": 6.87,
+    "use": 5.46,
+    "gap": 6.31,
+    "unsure": 2.99
+   },
+   "beats": {
+    "plan": 1.0,
+    "use": 0.9,
+    "gap": 0.98,
+    "unsure": 0.22
+   },
+   "miss": {
+    "plan": 1.5,
+    "same": 4.04,
+    "tide": 1.81
+   },
+   "above_plan": 9,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.58,
+     "plan": 10.24,
+     "unsure": 23.35,
+     "gap": 1.66,
+     "tide": 12.3,
+     "then": 7.73,
+     "rise": -0.85
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 9.86,
+     "plan": 13.13,
+     "unsure": 23.83,
+     "gap": 3.27,
+     "tide": 13.58,
+     "then": 15.42,
+     "rise": 5.56
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 9.85,
+     "plan": 12.97,
+     "unsure": 20.83,
+     "gap": 3.12,
+     "tide": 13.57,
+     "then": 14.68,
+     "rise": 4.83
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 13.67,
+     "plan": 17.15,
+     "unsure": 22.73,
+     "gap": 3.48,
+     "tide": 17.38,
+     "then": 20.42,
+     "rise": 6.75
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 14.72,
+     "plan": 19.85,
+     "unsure": 24.92,
+     "gap": 5.13,
+     "tide": 18.43,
+     "then": 19.03,
+     "rise": 4.32
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 12.6,
+     "plan": 16.42,
+     "unsure": 24.47,
+     "gap": 3.82,
+     "tide": 16.32,
+     "then": 15.93,
+     "rise": 3.33
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 7.78,
+     "plan": 10.67,
+     "unsure": 24.48,
+     "gap": 2.88,
+     "tide": 11.5,
+     "then": 10.38,
+     "rise": 2.6
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 37.23,
+     "plan": 42.82,
+     "unsure": 23.78,
+     "gap": 5.58,
+     "tide": 40.95,
+     "then": 44.85,
+     "rise": 7.62
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 30.63,
+     "plan": 35.78,
+     "unsure": 26.77,
+     "gap": 5.15,
+     "tide": 34.35,
+     "then": 37.63,
+     "rise": 7.0
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 23.87,
+     "plan": 27.5,
+     "unsure": 27.28,
+     "gap": 3.63,
+     "tide": 27.58,
+     "then": 28.83,
+     "rise": 4.97
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 35.02,
+     "plan": 38.68,
+     "unsure": 23.5,
+     "gap": 3.67,
+     "tide": 38.73,
+     "then": 41.0,
+     "rise": 5.98
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 17.08,
+     "plan": 20.55,
+     "unsure": 22.55,
+     "gap": 3.47,
+     "tide": 20.8,
+     "then": 20.77,
+     "rise": 3.68
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 31.07,
+     "plan": 34.63,
+     "unsure": 25.1,
+     "gap": 3.57,
+     "tide": 34.78,
+     "then": 33.85,
+     "rise": 2.78
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 20.82,
+     "plan": 25.3,
+     "unsure": 27.08,
+     "gap": 4.48,
+     "tide": 24.53,
+     "then": 24.07,
+     "rise": 3.25
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 18.28,
+     "plan": 21.75,
+     "unsure": 27.97,
+     "gap": 3.47,
+     "tide": 22.0,
+     "then": 19.05,
+     "rise": 0.77
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 7.73,
+     "plan": 10.92,
+     "unsure": 24.53,
+     "gap": 3.18,
+     "tide": 11.45,
+     "then": 9.2,
+     "rise": 1.47
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 9.75,
+     "plan": 12.58,
+     "unsure": 20.6,
+     "gap": 2.83,
+     "tide": 13.47,
+     "then": 12.62,
+     "rise": 2.87
+    }
+   ],
+   "from": [
+    "2025-12-29",
+    "2026-03-22"
+   ],
+   "to": [
+    "2026-06-29",
+    "2026-09-20"
+   ]
+  },
+  {
+   "start": 4,
+   "average": 4.16,
+   "best": 7.18,
+   "picked": {
+    "plan": 7.18,
+    "use": 7.18,
+    "gap": 6.53,
+    "unsure": 3.07
+   },
+   "beats": {
+    "plan": 1.0,
+    "use": 1.0,
+    "gap": 0.98,
+    "unsure": 0.18
+   },
+   "miss": {
+    "plan": 1.54,
+    "same": 4.16,
+    "tide": 1.85
+   },
+   "above_plan": 11,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.22,
+     "plan": 9.56,
+     "unsure": 23.0,
+     "gap": 1.34,
+     "tide": 11.72,
+     "then": 8.27,
+     "rise": 0.05
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 10.03,
+     "plan": 13.47,
+     "unsure": 26.52,
+     "gap": 3.43,
+     "tide": 13.53,
+     "then": 15.97,
+     "rise": 5.93
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 10.23,
+     "plan": 13.07,
+     "unsure": 21.18,
+     "gap": 2.83,
+     "tide": 13.73,
+     "then": 15.23,
+     "rise": 5.0
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 14.53,
+     "plan": 17.53,
+     "unsure": 22.45,
+     "gap": 3.0,
+     "tide": 18.03,
+     "then": 20.6,
+     "rise": 6.07
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 15.13,
+     "plan": 19.7,
+     "unsure": 25.08,
+     "gap": 4.57,
+     "tide": 18.63,
+     "then": 19.53,
+     "rise": 4.4
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 12.8,
+     "plan": 16.13,
+     "unsure": 24.95,
+     "gap": 3.33,
+     "tide": 16.3,
+     "then": 15.83,
+     "rise": 3.03
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 7.77,
+     "plan": 10.43,
+     "unsure": 25.18,
+     "gap": 2.67,
+     "tide": 11.27,
+     "then": 10.58,
+     "rise": 2.82
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 37.87,
+     "plan": 42.48,
+     "unsure": 25.02,
+     "gap": 4.62,
+     "tide": 41.37,
+     "then": 45.93,
+     "rise": 8.07
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 31.2,
+     "plan": 37.4,
+     "unsure": 27.3,
+     "gap": 6.2,
+     "tide": 34.7,
+     "then": 38.32,
+     "rise": 7.12
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 23.87,
+     "plan": 27.28,
+     "unsure": 28.37,
+     "gap": 3.42,
+     "tide": 27.37,
+     "then": 29.13,
+     "rise": 5.27
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 35.48,
+     "plan": 38.95,
+     "unsure": 24.27,
+     "gap": 3.47,
+     "tide": 38.98,
+     "then": 41.85,
+     "rise": 6.37
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 17.47,
+     "plan": 20.75,
+     "unsure": 22.98,
+     "gap": 3.28,
+     "tide": 20.97,
+     "then": 21.02,
+     "rise": 3.55
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 30.85,
+     "plan": 33.88,
+     "unsure": 25.92,
+     "gap": 3.03,
+     "tide": 34.35,
+     "then": 35.35,
+     "rise": 4.5
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 20.73,
+     "plan": 25.1,
+     "unsure": 28.1,
+     "gap": 4.37,
+     "tide": 24.23,
+     "then": 24.08,
+     "rise": 3.35
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 18.2,
+     "plan": 21.28,
+     "unsure": 29.53,
+     "gap": 3.08,
+     "tide": 21.7,
+     "then": 18.8,
+     "rise": 0.6
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 7.77,
+     "plan": 10.95,
+     "unsure": 24.72,
+     "gap": 3.18,
+     "tide": 11.27,
+     "then": 9.27,
+     "rise": 1.5
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 9.78,
+     "plan": 12.27,
+     "unsure": 21.13,
+     "gap": 2.48,
+     "tide": 13.28,
+     "then": 12.82,
+     "rise": 3.03
+    }
+   ],
+   "from": [
+    "2026-01-12",
+    "2026-04-05"
+   ],
+   "to": [
+    "2026-07-13",
+    "2026-10-04"
+   ]
+  },
+  {
+   "start": 5,
+   "average": 4.34,
+   "best": 7.46,
+   "picked": {
+    "plan": 7.46,
+    "use": 7.46,
+    "gap": 6.58,
+    "unsure": 3.69
+   },
+   "beats": {
+    "plan": 1.0,
+    "use": 1.0,
+    "gap": 0.98,
+    "unsure": 0.29
+   },
+   "miss": {
+    "plan": 1.44,
+    "same": 4.34,
+    "tide": 1.7
+   },
+   "above_plan": 13,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.16,
+     "plan": 8.52,
+     "unsure": 22.67,
+     "gap": 0.36,
+     "tide": 11.54,
+     "then": 9.75,
+     "rise": 1.59
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 10.46,
+     "plan": 13.88,
+     "unsure": 28.88,
+     "gap": 3.42,
+     "tide": 13.84,
+     "then": 15.9,
+     "rise": 5.44
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 10.23,
+     "plan": 12.95,
+     "unsure": 21.4,
+     "gap": 2.72,
+     "tide": 13.62,
+     "then": 15.65,
+     "rise": 5.42
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 15.13,
+     "plan": 17.75,
+     "unsure": 22.57,
+     "gap": 2.62,
+     "tide": 18.52,
+     "then": 21.03,
+     "rise": 5.9
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 15.7,
+     "plan": 19.52,
+     "unsure": 25.75,
+     "gap": 3.82,
+     "tide": 19.08,
+     "then": 19.88,
+     "rise": 4.18
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 13.07,
+     "plan": 16.25,
+     "unsure": 25.32,
+     "gap": 3.18,
+     "tide": 16.45,
+     "then": 16.33,
+     "rise": 3.27
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 7.95,
+     "plan": 10.77,
+     "unsure": 26.12,
+     "gap": 2.82,
+     "tide": 11.33,
+     "then": 11.05,
+     "rise": 3.1
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 38.58,
+     "plan": 42.85,
+     "unsure": 25.77,
+     "gap": 4.27,
+     "tide": 41.97,
+     "then": 46.68,
+     "rise": 8.1
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 31.65,
+     "plan": 38.17,
+     "unsure": 28.0,
+     "gap": 6.52,
+     "tide": 35.03,
+     "then": 39.15,
+     "rise": 7.5
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 24.77,
+     "plan": 28.35,
+     "unsure": 28.75,
+     "gap": 3.58,
+     "tide": 28.15,
+     "then": 29.7,
+     "rise": 4.93
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 35.72,
+     "plan": 39.23,
+     "unsure": 24.95,
+     "gap": 3.52,
+     "tide": 39.1,
+     "then": 42.48,
+     "rise": 6.77
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 17.55,
+     "plan": 20.73,
+     "unsure": 23.72,
+     "gap": 3.18,
+     "tide": 20.93,
+     "then": 21.32,
+     "rise": 3.77
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 31.23,
+     "plan": 35.28,
+     "unsure": 26.52,
+     "gap": 4.05,
+     "tide": 34.62,
+     "then": 34.88,
+     "rise": 3.65
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 20.87,
+     "plan": 25.15,
+     "unsure": 28.8,
+     "gap": 4.28,
+     "tide": 24.25,
+     "then": 25.02,
+     "rise": 4.15
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 17.87,
+     "plan": 20.92,
+     "unsure": 30.42,
+     "gap": 3.05,
+     "tide": 21.25,
+     "then": 19.33,
+     "rise": 1.47
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 8.0,
+     "plan": 10.85,
+     "unsure": 25.13,
+     "gap": 2.85,
+     "tide": 11.38,
+     "then": 9.38,
+     "rise": 1.38
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 10.2,
+     "plan": 12.35,
+     "unsure": 21.75,
+     "gap": 2.15,
+     "tide": 13.58,
+     "then": 13.32,
+     "rise": 3.12
+    }
+   ],
+   "from": [
+    "2026-01-26",
+    "2026-04-19"
+   ],
+   "to": [
+    "2026-07-27",
+    "2026-10-18"
+   ]
+  },
+  {
+   "start": 6,
+   "average": 4.68,
+   "best": 7.7,
+   "picked": {
+    "plan": 7.64,
+    "use": 7.64,
+    "gap": 5.34,
+    "unsure": 3.57
+   },
+   "beats": {
+    "plan": 1.0,
+    "use": 1.0,
+    "gap": 0.73,
+    "unsure": 0.16
+   },
+   "miss": {
+    "plan": 1.69,
+    "same": 4.68,
+    "tide": 1.87
+   },
+   "above_plan": 13,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.62,
+     "plan": 8.38,
+     "unsure": 23.27,
+     "gap": -0.24,
+     "tide": 11.97,
+     "then": 10.25,
+     "rise": 1.63
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 11.16,
+     "plan": 15.08,
+     "unsure": 27.98,
+     "gap": 3.92,
+     "tide": 14.51,
+     "then": 18.38,
+     "rise": 7.22
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 10.42,
+     "plan": 13.27,
+     "unsure": 21.88,
+     "gap": 2.85,
+     "tide": 13.77,
+     "then": 16.02,
+     "rise": 5.6
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 15.75,
+     "plan": 18.17,
+     "unsure": 22.43,
+     "gap": 2.42,
+     "tide": 19.1,
+     "then": 21.38,
+     "rise": 5.63
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 16.13,
+     "plan": 19.2,
+     "unsure": 26.18,
+     "gap": 3.07,
+     "tide": 19.48,
+     "then": 20.75,
+     "rise": 4.62
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 13.37,
+     "plan": 16.35,
+     "unsure": 25.55,
+     "gap": 2.98,
+     "tide": 16.72,
+     "then": 16.93,
+     "rise": 3.57
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 7.92,
+     "plan": 10.27,
+     "unsure": 27.12,
+     "gap": 2.35,
+     "tide": 11.27,
+     "then": 11.28,
+     "rise": 3.37
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 38.33,
+     "plan": 42.08,
+     "unsure": 27.13,
+     "gap": 3.75,
+     "tide": 41.68,
+     "then": 46.68,
+     "rise": 8.35
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 32.02,
+     "plan": 38.87,
+     "unsure": 29.03,
+     "gap": 6.85,
+     "tide": 35.37,
+     "then": 39.55,
+     "rise": 7.53
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 25.25,
+     "plan": 28.7,
+     "unsure": 29.52,
+     "gap": 3.45,
+     "tide": 28.6,
+     "then": 29.73,
+     "rise": 4.48
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 35.83,
+     "plan": 39.58,
+     "unsure": 25.48,
+     "gap": 3.75,
+     "tide": 39.18,
+     "then": 42.87,
+     "rise": 7.03
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 17.32,
+     "plan": 20.6,
+     "unsure": 24.58,
+     "gap": 3.28,
+     "tide": 20.67,
+     "then": 21.48,
+     "rise": 4.17
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 31.13,
+     "plan": 35.8,
+     "unsure": 27.5,
+     "gap": 4.67,
+     "tide": 34.48,
+     "then": 35.35,
+     "rise": 4.22
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 20.92,
+     "plan": 25.27,
+     "unsure": 29.25,
+     "gap": 4.35,
+     "tide": 24.27,
+     "then": 25.2,
+     "rise": 4.28
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 17.97,
+     "plan": 20.63,
+     "unsure": 30.55,
+     "gap": 2.67,
+     "tide": 21.32,
+     "then": 19.9,
+     "rise": 1.93
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 8.08,
+     "plan": 10.83,
+     "unsure": 25.35,
+     "gap": 2.75,
+     "tide": 11.43,
+     "then": 10.02,
+     "rise": 1.93
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 10.05,
+     "plan": 12.1,
+     "unsure": 22.82,
+     "gap": 2.05,
+     "tide": 13.4,
+     "then": 14.05,
+     "rise": 4.0
+    }
+   ],
+   "from": [
+    "2026-02-09",
+    "2026-05-03"
+   ],
+   "to": [
+    "2026-08-10",
+    "2026-11-01"
+   ]
+  },
+  {
+   "start": 7,
+   "average": 4.87,
+   "best": 7.7,
+   "picked": {
+    "plan": 7.52,
+    "use": 7.52,
+    "gap": 5.92,
+    "unsure": 5.11
+   },
+   "beats": {
+    "plan": 1.0,
+    "use": 1.0,
+    "gap": 0.84,
+    "unsure": 0.6
+   },
+   "miss": {
+    "plan": 1.82,
+    "same": 4.87,
+    "tide": 2.0
+   },
+   "above_plan": 14,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.98,
+     "plan": 8.68,
+     "unsure": 23.77,
+     "gap": -0.3,
+     "tide": 12.28,
+     "then": 10.57,
+     "rise": 1.59
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 11.16,
+     "plan": 14.94,
+     "unsure": 26.88,
+     "gap": 3.78,
+     "tide": 14.46,
+     "then": 17.82,
+     "rise": 6.66
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 10.43,
+     "plan": 13.32,
+     "unsure": 21.92,
+     "gap": 2.88,
+     "tide": 13.73,
+     "then": 16.25,
+     "rise": 5.82
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 16.02,
+     "plan": 18.22,
+     "unsure": 22.65,
+     "gap": 2.2,
+     "tide": 19.32,
+     "then": 21.73,
+     "rise": 5.72
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 16.42,
+     "plan": 19.5,
+     "unsure": 26.05,
+     "gap": 3.08,
+     "tide": 19.72,
+     "then": 21.73,
+     "rise": 5.32
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 13.85,
+     "plan": 16.88,
+     "unsure": 25.13,
+     "gap": 3.03,
+     "tide": 17.15,
+     "then": 18.0,
+     "rise": 4.15
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 8.2,
+     "plan": 10.25,
+     "unsure": 26.85,
+     "gap": 2.05,
+     "tide": 11.5,
+     "then": 11.23,
+     "rise": 3.03
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 38.68,
+     "plan": 42.35,
+     "unsure": 27.27,
+     "gap": 3.67,
+     "tide": 41.98,
+     "then": 47.28,
+     "rise": 8.6
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 32.17,
+     "plan": 38.85,
+     "unsure": 29.53,
+     "gap": 6.68,
+     "tide": 35.47,
+     "then": 40.0,
+     "rise": 7.83
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 25.52,
+     "plan": 28.92,
+     "unsure": 29.45,
+     "gap": 3.4,
+     "tide": 28.82,
+     "then": 30.77,
+     "rise": 5.25
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 36.57,
+     "plan": 40.38,
+     "unsure": 24.95,
+     "gap": 3.82,
+     "tide": 39.87,
+     "then": 42.68,
+     "rise": 6.12
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 17.78,
+     "plan": 20.82,
+     "unsure": 24.3,
+     "gap": 3.03,
+     "tide": 21.08,
+     "then": 21.87,
+     "rise": 4.08
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 31.37,
+     "plan": 35.7,
+     "unsure": 27.38,
+     "gap": 4.33,
+     "tide": 34.67,
+     "then": 37.05,
+     "rise": 5.68
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 21.18,
+     "plan": 25.6,
+     "unsure": 29.08,
+     "gap": 4.42,
+     "tide": 24.48,
+     "then": 25.42,
+     "rise": 4.23
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 18.37,
+     "plan": 20.98,
+     "unsure": 30.45,
+     "gap": 2.62,
+     "tide": 21.67,
+     "then": 20.62,
+     "rise": 2.25
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 8.32,
+     "plan": 11.15,
+     "unsure": 24.82,
+     "gap": 2.83,
+     "tide": 11.62,
+     "then": 10.97,
+     "rise": 2.65
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 10.25,
+     "plan": 11.9,
+     "unsure": 22.93,
+     "gap": 1.65,
+     "tide": 13.55,
+     "then": 13.98,
+     "rise": 3.73
+    }
+   ],
+   "from": [
+    "2026-02-23",
+    "2026-05-17"
+   ],
+   "to": [
+    "2026-08-24",
+    "2026-11-15"
+   ]
+  },
+  {
+   "start": 8,
+   "average": 4.72,
+   "best": 7.05,
+   "picked": {
+    "plan": 6.66,
+    "use": 6.66,
+    "gap": 5.92,
+    "unsure": 4.36
+   },
+   "beats": {
+    "plan": 0.99,
+    "use": 0.99,
+    "gap": 0.93,
+    "unsure": 0.34
+   },
+   "miss": {
+    "plan": 1.68,
+    "same": 4.72,
+    "tide": 1.64
+   },
+   "above_plan": 14,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 8.97,
+     "plan": 9.75,
+     "unsure": 23.97,
+     "gap": 0.78,
+     "tide": 12.18,
+     "then": 12.22,
+     "rise": 3.25
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 13.36,
+     "plan": 18.46,
+     "unsure": 25.57,
+     "gap": 5.1,
+     "tide": 16.58,
+     "then": 17.56,
+     "rise": 4.2
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 10.68,
+     "plan": 13.53,
+     "unsure": 21.73,
+     "gap": 2.85,
+     "tide": 13.9,
+     "then": 16.33,
+     "rise": 5.65
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 16.45,
+     "plan": 18.73,
+     "unsure": 22.57,
+     "gap": 2.28,
+     "tide": 19.67,
+     "then": 22.45,
+     "rise": 6.0
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 16.78,
+     "plan": 19.85,
+     "unsure": 26.2,
+     "gap": 3.07,
+     "tide": 20.0,
+     "then": 22.12,
+     "rise": 5.33
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 14.65,
+     "plan": 17.45,
+     "unsure": 25.0,
+     "gap": 2.8,
+     "tide": 17.87,
+     "then": 18.58,
+     "rise": 3.93
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 8.52,
+     "plan": 10.52,
+     "unsure": 26.72,
+     "gap": 2.0,
+     "tide": 11.73,
+     "then": 11.77,
+     "rise": 3.25
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 40.1,
+     "plan": 43.43,
+     "unsure": 27.33,
+     "gap": 3.33,
+     "tide": 43.32,
+     "then": 47.68,
+     "rise": 7.58
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 33.18,
+     "plan": 39.78,
+     "unsure": 28.85,
+     "gap": 6.6,
+     "tide": 36.4,
+     "then": 40.17,
+     "rise": 6.98
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 25.8,
+     "plan": 29.1,
+     "unsure": 28.68,
+     "gap": 3.3,
+     "tide": 29.02,
+     "then": 30.9,
+     "rise": 5.1
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 36.95,
+     "plan": 40.78,
+     "unsure": 25.08,
+     "gap": 3.83,
+     "tide": 40.17,
+     "then": 42.37,
+     "rise": 5.42
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 18.03,
+     "plan": 21.28,
+     "unsure": 24.55,
+     "gap": 3.25,
+     "tide": 21.25,
+     "then": 21.93,
+     "rise": 3.9
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 31.95,
+     "plan": 36.72,
+     "unsure": 25.88,
+     "gap": 4.77,
+     "tide": 35.17,
+     "then": 38.53,
+     "rise": 6.58
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 21.5,
+     "plan": 25.62,
+     "unsure": 29.33,
+     "gap": 4.12,
+     "tide": 24.72,
+     "then": 25.55,
+     "rise": 4.05
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 18.5,
+     "plan": 21.4,
+     "unsure": 30.45,
+     "gap": 2.9,
+     "tide": 21.72,
+     "then": 20.53,
+     "rise": 2.03
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 8.58,
+     "plan": 11.15,
+     "unsure": 24.93,
+     "gap": 2.57,
+     "tide": 11.8,
+     "then": 11.83,
+     "rise": 3.25
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 10.25,
+     "plan": 11.93,
+     "unsure": 22.83,
+     "gap": 1.68,
+     "tide": 13.47,
+     "then": 13.93,
+     "rise": 3.68
+    }
+   ],
+   "from": [
+    "2026-03-09",
+    "2026-05-31"
+   ],
+   "to": [
+    "2026-09-07",
+    "2026-11-29"
+   ]
+  },
+  {
+   "start": 9,
+   "average": 4.48,
+   "best": 6.84,
+   "picked": {
+    "plan": 5.72,
+    "use": 5.72,
+    "gap": 5.07,
+    "unsure": 3.83
+   },
+   "beats": {
+    "plan": 0.93,
+    "use": 0.93,
+    "gap": 0.76,
+    "unsure": 0.22
+   },
+   "miss": {
+    "plan": 1.81,
+    "same": 4.48,
+    "tide": 1.56
+   },
+   "above_plan": 13,
+   "industries": [
+    {
+     "code": "21",
+     "name": "Mining and oil",
+     "use": 9.28,
+     "plan": 10.27,
+     "unsure": 24.15,
+     "gap": 0.99,
+     "tide": 12.48,
+     "then": 12.47,
+     "rise": 3.19
+    },
+    {
+     "code": "22",
+     "name": "Power and water",
+     "use": 16.48,
+     "plan": 21.34,
+     "unsure": 24.32,
+     "gap": 4.86,
+     "tide": 19.68,
+     "then": 18.88,
+     "rise": 2.4
+    },
+    {
+     "code": "23",
+     "name": "Construction",
+     "use": 11.18,
+     "plan": 13.88,
+     "unsure": 21.92,
+     "gap": 2.7,
+     "tide": 14.38,
+     "then": 16.37,
+     "rise": 5.18
+    },
+    {
+     "code": "31",
+     "name": "Factories",
+     "use": 16.53,
+     "plan": 19.07,
+     "unsure": 22.28,
+     "gap": 2.53,
+     "tide": 19.73,
+     "then": 23.33,
+     "rise": 6.8
+    },
+    {
+     "code": "42",
+     "name": "Wholesale",
+     "use": 17.15,
+     "plan": 20.4,
+     "unsure": 26.1,
+     "gap": 3.25,
+     "tide": 20.35,
+     "then": 22.37,
+     "rise": 5.22
+    },
+    {
+     "code": "44",
+     "name": "Shops",
+     "use": 14.97,
+     "plan": 17.53,
+     "unsure": 25.28,
+     "gap": 2.57,
+     "tide": 18.17,
+     "then": 19.2,
+     "rise": 4.23
+    },
+    {
+     "code": "48",
+     "name": "Transport and storage",
+     "use": 8.77,
+     "plan": 10.63,
+     "unsure": 26.82,
+     "gap": 1.87,
+     "tide": 11.97,
+     "then": 11.57,
+     "rise": 2.8
+    },
+    {
+     "code": "51",
+     "name": "Software and media",
+     "use": 41.1,
+     "plan": 43.62,
+     "unsure": 27.17,
+     "gap": 2.52,
+     "tide": 44.3,
+     "then": 47.63,
+     "rise": 6.53
+    },
+    {
+     "code": "52",
+     "name": "Banks and insurance",
+     "use": 33.82,
+     "plan": 40.48,
+     "unsure": 28.87,
+     "gap": 6.67,
+     "tide": 37.02,
+     "then": 39.42,
+     "rise": 5.6
+    },
+    {
+     "code": "53",
+     "name": "Property and rentals",
+     "use": 26.33,
+     "plan": 29.32,
+     "unsure": 28.6,
+     "gap": 2.98,
+     "tide": 29.53,
+     "then": 30.95,
+     "rise": 4.62
+    },
+    {
+     "code": "54",
+     "name": "Professional services",
+     "use": 37.22,
+     "plan": 41.05,
+     "unsure": 25.18,
+     "gap": 3.83,
+     "tide": 40.42,
+     "then": 42.25,
+     "rise": 5.03
+    },
+    {
+     "code": "56",
+     "name": "Office support and cleaning",
+     "use": 18.35,
+     "plan": 21.75,
+     "unsure": 24.53,
+     "gap": 3.4,
+     "tide": 21.55,
+     "then": 22.22,
+     "rise": 3.87
+    },
+    {
+     "code": "61",
+     "name": "Schools and training",
+     "use": 32.23,
+     "plan": 36.92,
+     "unsure": 25.82,
+     "gap": 4.68,
+     "tide": 35.43,
+     "then": 39.43,
+     "rise": 7.2
+    },
+    {
+     "code": "62",
+     "name": "Health care",
+     "use": 21.8,
+     "plan": 25.97,
+     "unsure": 29.18,
+     "gap": 4.17,
+     "tide": 25.0,
+     "then": 25.7,
+     "rise": 3.9
+    },
+    {
+     "code": "71",
+     "name": "Arts and sport",
+     "use": 18.38,
+     "plan": 20.95,
+     "unsure": 30.83,
+     "gap": 2.57,
+     "tide": 21.58,
+     "then": 20.38,
+     "rise": 2.0
+    },
+    {
+     "code": "72",
+     "name": "Hotels and restaurants",
+     "use": 8.42,
+     "plan": 11.2,
+     "unsure": 24.8,
+     "gap": 2.78,
+     "tide": 11.62,
+     "then": 12.15,
+     "rise": 3.73
+    },
+    {
+     "code": "81",
+     "name": "Repairs and personal services",
+     "use": 10.27,
+     "plan": 12.05,
+     "unsure": 22.8,
+     "gap": 1.78,
+     "tide": 13.47,
+     "then": 14.13,
+     "rise": 3.87
+    }
+   ],
+   "from": [
+    "2026-03-23",
+    "2026-06-14"
+   ],
+   "to": [
+    "2026-09-21",
+    "2026-12-13"
+   ]
+  }
+ ],
+ "miss": {
+  "plan": 1.54,
+  "same": 4.19,
+  "tide": 1.69
+ },
+ "fine_miss": {
+  "plan": 2.47,
+  "same": 4.85,
+  "tide": 2.48
+ },
+ "picked": {
+  "plan": 6.48,
+  "use": 6.26,
+  "gap": 5.85,
+  "unsure": 3.41,
+  "average": 4.17,
+  "best": 6.92
+ },
+ "beats": {
+  "plan": 0.97,
+  "use": 0.96,
+  "gap": 0.92,
+  "unsure": 0.25
+ },
+ "outlook": [
+  {
+   "code": "51",
+   "name": "Software and media",
+   "use": 47.63,
+   "plan": 50.72,
+   "unsure": 24.58,
+   "gap": 3.08,
+   "tide": 51.38,
+   "first": 37.67,
+   "year_rise": 9.97,
+   "low": 49.09,
+   "high": 53.87
+  },
+  {
+   "code": "54",
+   "name": "Professional services",
+   "use": 42.25,
+   "plan": 46.37,
+   "unsure": 23.83,
+   "gap": 4.12,
+   "tide": 46.0,
+   "first": 34.17,
+   "year_rise": 8.08,
+   "low": 44.74,
+   "high": 49.52
+  },
+  {
+   "code": "52",
+   "name": "Banks and insurance",
+   "use": 39.42,
+   "plan": 45.2,
+   "unsure": 26.17,
+   "gap": 5.78,
+   "tide": 43.17,
+   "first": 30.42,
+   "year_rise": 9.0,
+   "low": 43.57,
+   "high": 48.36
+  },
+  {
+   "code": "61",
+   "name": "Schools and training",
+   "use": 39.43,
+   "plan": 43.45,
+   "unsure": 25.03,
+   "gap": 4.02,
+   "tide": 43.18,
+   "first": 30.62,
+   "year_rise": 8.82,
+   "low": 41.82,
+   "high": 46.61
+  },
+  {
+   "code": "53",
+   "name": "Property and rentals",
+   "use": 30.95,
+   "plan": 35.8,
+   "unsure": 26.9,
+   "gap": 4.85,
+   "tide": 34.7,
+   "first": 23.53,
+   "year_rise": 7.42,
+   "low": 34.17,
+   "high": 38.96
+  },
+  {
+   "code": "62",
+   "name": "Health care",
+   "use": 25.7,
+   "plan": 29.9,
+   "unsure": 28.33,
+   "gap": 4.2,
+   "tide": 29.45,
+   "first": 20.7,
+   "year_rise": 5.0,
+   "low": 28.27,
+   "high": 33.06
+  },
+  {
+   "code": "31",
+   "name": "Factories",
+   "use": 23.33,
+   "plan": 27.72,
+   "unsure": 24.03,
+   "gap": 4.38,
+   "tide": 27.08,
+   "first": 12.43,
+   "year_rise": 10.9,
+   "low": 26.09,
+   "high": 30.87
+  },
+  {
+   "code": "42",
+   "name": "Wholesale",
+   "use": 22.37,
+   "plan": 27.13,
+   "unsure": 27.85,
+   "gap": 4.77,
+   "tide": 26.12,
+   "first": 13.57,
+   "year_rise": 8.8,
+   "low": 25.5,
+   "high": 30.29
+  },
+  {
+   "code": "56",
+   "name": "Office support and cleaning",
+   "use": 22.22,
+   "plan": 26.08,
+   "unsure": 26.53,
+   "gap": 3.87,
+   "tide": 25.97,
+   "first": 16.58,
+   "year_rise": 5.63,
+   "low": 24.45,
+   "high": 29.24
+  },
+  {
+   "code": "71",
+   "name": "Arts and sport",
+   "use": 20.38,
+   "plan": 23.87,
+   "unsure": 31.07,
+   "gap": 3.48,
+   "tide": 24.13,
+   "first": 17.53,
+   "year_rise": 2.85,
+   "low": 22.24,
+   "high": 27.02
+  },
+  {
+   "code": "22",
+   "name": "Power and water",
+   "use": 18.88,
+   "plan": 22.65,
+   "unsure": 30.95,
+   "gap": 3.77,
+   "tide": 22.63,
+   "first": 13.4,
+   "year_rise": 5.48,
+   "low": 21.02,
+   "high": 25.81
+  },
+  {
+   "code": "44",
+   "name": "Shops",
+   "use": 19.2,
+   "plan": 22.55,
+   "unsure": 26.65,
+   "gap": 3.35,
+   "tide": 22.95,
+   "first": 12.63,
+   "year_rise": 6.57,
+   "low": 20.92,
+   "high": 25.71
+  },
+  {
+   "code": "23",
+   "name": "Construction",
+   "use": 16.37,
+   "plan": 19.28,
+   "unsure": 24.75,
+   "gap": 2.92,
+   "tide": 20.12,
+   "first": 9.17,
+   "year_rise": 7.2,
+   "low": 17.65,
+   "high": 22.44
+  },
+  {
+   "code": "81",
+   "name": "Repairs and personal services",
+   "use": 14.13,
+   "plan": 16.37,
+   "unsure": 24.83,
+   "gap": 2.23,
+   "tide": 17.88,
+   "first": 9.85,
+   "year_rise": 4.28,
+   "low": 14.74,
+   "high": 19.52
+  },
+  {
+   "code": "21",
+   "name": "Mining and oil",
+   "use": 12.47,
+   "plan": 15.45,
+   "unsure": 21.88,
+   "gap": 2.98,
+   "tide": 16.22,
+   "first": 8.52,
+   "year_rise": 3.95,
+   "low": 13.82,
+   "high": 18.61
+  },
+  {
+   "code": "72",
+   "name": "Hotels and restaurants",
+   "use": 12.15,
+   "plan": 15.4,
+   "unsure": 28.42,
+   "gap": 3.25,
+   "tide": 15.9,
+   "first": 8.0,
+   "year_rise": 4.15,
+   "low": 13.77,
+   "high": 18.56
+  },
+  {
+   "code": "48",
+   "name": "Transport and storage",
+   "use": 11.57,
+   "plan": 14.5,
+   "unsure": 28.08,
+   "gap": 2.93,
+   "tide": 15.32,
+   "first": 7.58,
+   "year_rise": 3.98,
+   "low": 12.87,
+   "high": 17.66
+  }
+ ],
+ "outlook_from": [
+  "2026-09-21",
+  "2026-12-13"
+ ],
+ "band": [
+  -1.63,
+  3.16
+ ],
+ "game": {
+  "trees": {
+   "31": {
+    "name": "Factories",
+    "now": 17,
+    "plan": 19,
+    "then": 23
+   },
+   "44": {
+    "name": "Shops",
+    "now": 15,
+    "plan": 18,
+    "then": 19
+   },
+   "51": {
+    "name": "Software and media",
+    "now": 41,
+    "plan": 44,
+    "then": 48
+   },
+   "52": {
+    "name": "Banks and insurance",
+    "now": 34,
+    "plan": 40,
+    "then": 39
+   },
+   "54": {
+    "name": "Professional services",
+    "now": 37,
+    "plan": 41,
+    "then": 42
+   },
+   "61": {
+    "name": "Schools and training",
+    "now": 32,
+    "plan": 37,
+    "then": 39
+   },
+   "62": {
+    "name": "Health care",
+    "now": 22,
+    "plan": 26,
+    "then": 26
+   },
+   "72": {
+    "name": "Hotels and restaurants",
+    "now": 8,
+    "plan": 11,
+    "then": 12
+   }
+  },
+  "from": [
+   "2026-03-23",
+   "2026-06-14"
+  ],
+  "to": [
+   "2026-09-21",
+   "2026-12-13"
+  ],
+  "pick": [
+   "51",
+   "54",
+   "52"
+  ]
+ }
+}
